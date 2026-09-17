@@ -94,6 +94,15 @@ img { max-width: 100%; }
 .article-header .card-tag { font-size: 13px; }
 .article-header h1 { font-size: 34px; line-height: 1.4; margin: 10px 0 14px; }
 .article-meta { color: #94a3b8; font-size: 14px; margin-bottom: 8px; }
+.author-box {
+  margin: 34px 0 6px; padding: 18px 20px;
+  background: #eff6ff; border-left: 4px solid var(--primary);
+  border-radius: 8px; font-size: 15px; line-height: 1.85;
+}
+.author-box p { margin: 0; color: #334155; }
+.author-box a { color: var(--primary); font-weight: 600; text-decoration: none; }
+.author-box a:hover { text-decoration: underline; }
+
 .article-body {
   background: var(--card); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 40px 44px; margin: 24px 0 40px;
