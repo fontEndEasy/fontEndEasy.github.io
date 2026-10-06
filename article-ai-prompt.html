@@ -5,8 +5,8 @@
      crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>提示词入门：普通人 30 分钟学会的 AI 提问框架 - AI效率派</title>
-  <meta name="description" content="不会写提示词，再强的 AI 也白搭。本文用 12 个真实改写案例，讲透普通人 30 分钟能掌握的提问框架：身份、任务、背景、格式、范例五要素。">
+  <title data-zh="提示词入门：普通人 30 分钟学会的 AI 提问框架 - AI效率派" data-en="Prompt Writing 101: A Questioning Framework Anyone Can Learn in 30 Minutes - AI Efficiency Hub">提示词入门：普通人 30 分钟学会的 AI 提问框架 - AI效率派</title>
+  <meta name="description" content="不会写提示词，再强的 AI 也白搭。本文用 12 个真实改写案例，讲透普通人 30 分钟能掌握的提问框架：身份、任务、背景、格式、范例五要素。" data-zh="不会写提示词，再强的 AI 也白搭。本文用 12 个真实改写案例，讲透普通人 30 分钟能掌握的提问框架：身份、任务、背景、格式、范例五要素。" data-en="Without decent prompts, even the strongest AI is wasted. Using real rewrite examples, this article breaks down a questioning framework anyone can master in 30 minutes: the five elements of role, task, context, format and example.">
   <link rel="canonical" href="https://fontendeasy.github.io/article-ai-prompt.html">
   <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -38,129 +38,131 @@
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="index.html">AI<span>效率派</span></a>
+      <a class="logo" href="index.html">AI<span><span class="zh">效率派</span><span class="en">Efficiency</span></span></a>
       <ul class="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="article-ai-writing.html">AI写作</a></li>
-        <li><a href="article-ai-video.html">AI视频</a></li>
-        <li><a href="article-ai-image.html">AI绘画</a></li>
-        <li><a href="author.html">作者介绍</a></li>
-        <li><a href="about.html">关于我们</a></li>
+        <li><a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a></li>
+        <li><a href="article-ai-writing.html"><span class="zh">AI写作</span><span class="en">AI Writing</span></a></li>
+        <li><a href="article-ai-video.html"><span class="zh">AI视频</span><span class="en">AI Video</span></a></li>
+        <li><a href="article-ai-image.html"><span class="zh">AI绘画</span><span class="en">AI Art</span></a></li>
+        <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+        <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About</span></a></li>
       </ul>
+      <button class="lang-toggle" type="button">EN</button>
     </div>
   </header>
 
   <main class="container">
     <div class="article-header">
-      <span class="card-tag">AI 方法论</span>
-      <h1>提示词入门：普通人 30 分钟学会的 AI 提问框架</h1>
-      <div class="article-meta">2026-09-06 · 约 10 分钟阅读 · 主笔：<a href="author.html">阿泽</a></div>
+      <span class="card-tag"><span class="zh">AI 方法论</span><span class="en">AI Methodology</span></span>
+      <h1><span class="zh">提示词入门：普通人 30 分钟学会的 AI 提问框架</span><span class="en">Prompt Writing 101: A Questioning Framework Anyone Can Learn in 30 Minutes</span></h1>
+      <div class="article-meta"><span class="zh">2026-09-06 · 约 10 分钟阅读 · 主笔：</span><span class="en">2026-09-06 · 10 min read · By </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></div>
     </div>
 
     <div class="article-body">
-      <p>做评测这两年，我们见过太多这样的抱怨："AI 也就那样，写出来的东西没法用。"但把对方的提问原文要来看，通常是这样的：<strong>"帮我写个周报。"</strong>——就这五个字。你把这句话发给一个新来的实习生，他也写不出来，因为他不知道你这周干了什么、给谁看、写到什么颗粒度。</p>
-      <p>AI 和实习生一样：<strong>它不缺能力，缺的是清晰的指令</strong>。本站所有横评反复验证过同一个结论：同一款工具，朴素提问和结构化提问的产出质量差距，经常超过不同工具之间的差距。这篇文章就是把"结构化提问"拆到最简，配上 12 个可以直接抄的改写案例。</p>
+      <p><span class="zh">做评测这两年，我们见过太多这样的抱怨："AI 也就那样，写出来的东西没法用。"但把对方的提问原文要来看，通常是这样的：<strong>"帮我写个周报。"</strong>——就这五个字。你把这句话发给一个新来的实习生，他也写不出来，因为他不知道你这周干了什么、给谁看、写到什么颗粒度。</span><span class="en">After two years of reviewing tools, we've heard the complaint countless times: "AI is overrated — what it writes is unusable." But when we ask to see the original prompt, it usually looks like this: <strong>"Write me a weekly report."</strong> — that's it, five words. Hand that same sentence to a brand-new intern and they can't do it either, because they don't know what you did this week, who it's for, or how detailed it should be.</span></p>
+      <p><span class="zh">AI 和实习生一样：<strong>它不缺能力，缺的是清晰的指令</strong>。本站所有横评反复验证过同一个结论：同一款工具，朴素提问和结构化提问的产出质量差距，经常超过不同工具之间的差距。这篇文章就是把"结构化提问"拆到最简，配上可以直接抄的改写案例。</span><span class="en">AI is like that intern: <strong>it doesn't lack capability — it lacks clear instructions.</strong> Every comparison we've run has verified the same conclusion: with the same tool, the quality gap between a naive prompt and a structured one often exceeds the gap between different tools. This article breaks "structured prompting" down to its simplest form, with rewrite examples you can copy directly.</span></p>
 
-      <h2>五要素框架：身份 + 任务 + 背景 + 格式 + 范例</h2>
-      <p>别被"提示词工程"这个词吓到，它翻译成人话就是<strong>把话说清楚</strong>。一个合格的指令只需要五个要素，缺哪个补哪个：</p>
+      <h2><span class="zh">五要素框架：身份 + 任务 + 背景 + 格式 + 范例</span><span class="en">The Five-Element Framework: Role + Task + Context + Format + Example</span></h2>
+      <p><span class="zh">别被"提示词工程"这个词吓到，它翻译成人话就是<strong>把话说清楚</strong>。一个合格的指令只需要五个要素，缺哪个补哪个：</span><span class="en">Don't be intimidated by the term "prompt engineering" — in plain language it just means <strong>saying what you actually want</strong>. A proper instruction needs only five elements; add whichever is missing:</span></p>
       <table>
-        <tr><th>要素</th><th>回答的问题</th><th>例子</th></tr>
-        <tr><td><strong>身份</strong></td><td>你要 AI 扮演谁？</td><td>"你是一位小红书运营总监"</td></tr>
-        <tr><td><strong>任务</strong></td><td>具体做什么动作？</td><td>"帮我把这段产品介绍改成种草文案"</td></tr>
-        <tr><td><strong>背景</strong></td><td>给谁看、用在什么场景？</td><td>"读者是 25-35 岁职场女性，发布在小红书"</td></tr>
-        <tr><td><strong>格式</strong></td><td>输出成什么样？</td><td>"200 字以内，带 3 个 emoji，结尾留一个互动问题"</td></tr>
-        <tr><td><strong>范例</strong></td><td>有没有参考答案？</td><td>"风格参考：'姐妹们！这个神器让我早下班一小时…'"</td></tr>
+        <tr><th><span class="zh">要素</span><span class="en">Element</span></th><th><span class="zh">回答的问题</span><span class="en">Question It Answers</span></th><th><span class="zh">例子</span><span class="en">Example</span></th></tr>
+        <tr><td><strong><span class="zh">身份</span><span class="en">Role</span></strong></td><td><span class="zh">你要 AI 扮演谁？</span><span class="en">Who should AI play?</span></td><td><span class="zh">"你是一位小红书运营总监"</span><span class="en">"You are a Xiaohongshu content director"</span></td></tr>
+        <tr><td><strong><span class="zh">任务</span><span class="en">Task</span></strong></td><td><span class="zh">具体做什么动作？</span><span class="en">What exactly should it do?</span></td><td><span class="zh">"帮我把这段产品介绍改成种草文案"</span><span class="en">"Rewrite this product intro as a recommendation post"</span></td></tr>
+        <tr><td><strong><span class="zh">背景</span><span class="en">Context</span></strong></td><td><span class="zh">给谁看、用在什么场景？</span><span class="en">Who reads it, in what setting?</span></td><td><span class="zh">"读者是 25-35 岁职场女性，发布在小红书"</span><span class="en">"Readers are working women aged 25-35, published on Xiaohongshu"</span></td></tr>
+        <tr><td><strong><span class="zh">格式</span><span class="en">Format</span></strong></td><td><span class="zh">输出成什么样？</span><span class="en">What should the output look like?</span></td><td><span class="zh">"200 字以内，带 3 个 emoji，结尾留一个互动问题"</span><span class="en">"Under 200 words, 3 emojis, end with an interactive question"</span></td></tr>
+        <tr><td><strong><span class="zh">范例</span><span class="en">Example</span></strong></td><td><span class="zh">有没有参考答案？</span><span class="en">Is there a reference answer?</span></td><td><span class="zh">"风格参考：'姐妹们！这个神器让我早下班一小时…'"</span><span class="en">"Style reference: 'Girls! This gadget got me off work an hour early…'"</span></td></tr>
       </table>
-      <p>五要素不需要每次都写全。经验法则：<strong>身份和格式对质量影响最大，优先写；背景决定内容方向，尽量写；范例是加速器，有就必须给</strong>。</p>
+      <p><span class="zh">五要素不需要每次都写全。经验法则：<strong>身份和格式对质量影响最大，优先写；背景决定内容方向，尽量写；范例是加速器，有就必须给</strong>。</span><span class="en">You don't need all five every time. Rule of thumb: <strong>role and format have the biggest impact on quality — write them first; context decides the direction of the content — write it when you can; examples are accelerators — whenever you have one, include it.</strong></span></p>
 
-      <h2>三个真实改写案例（改前 vs 改后）</h2>
+      <h2><span class="zh">三个真实改写案例（改前 vs 改后）</span><span class="en">Three Real Rewrite Cases (Before vs After)</span></h2>
 
-      <h3>案例一：写周报</h3>
-      <p><strong>改前：</strong>"帮我写个周报"</strong></p>
-      <p>产出：一篇空洞的模板文，"本周完成了各项工作，下周将继续努力"——完全不能用。</p>
-      <p><strong>改后：</strong>"你是我（一名新媒体运营）的写作助理。帮我把下面 5 条工作记录整理成周报，给部门主管看，他最关心数据变化和下周计划。要求：150 字以内，分'本周成果 / 数据亮点 / 下周计划'三段，语气务实，不用形容词堆砌。工作记录：①发布了 3 条短视频，总播放 4.2 万；②粉丝净增 800；③接洽了 2 个商务合作；④账号被限流一次，已申诉。"</p>
-      <p>产出：主管视角的信息排布，数据前置，还主动把"限流申诉"放进了风险提示。直接可用。</p>
+      <h3><span class="zh">案例一：写周报</span><span class="en">Case 1: Weekly Reports</span></h3>
+      <p><span class="zh"><strong>改前：</strong>"帮我写个周报"</span><span class="en"><strong>Before:</strong> "Write me a weekly report"</span></p>
+      <p><span class="zh">产出：一篇空洞的模板文，"本周完成了各项工作，下周将继续努力"——完全不能用。</span><span class="en">Output: a hollow template — "completed various tasks this week, will continue to work hard next week" — completely unusable.</span></p>
+      <p><span class="zh"><strong>改后：</strong>"你是我（一名新媒体运营）的写作助理。帮我把下面 5 条工作记录整理成周报，给部门主管看，他最关心数据变化和下周计划。要求：150 字以内，分'本周成果 / 数据亮点 / 下周计划'三段，语气务实，不用形容词堆砌。工作记录：①发布了 3 条短视频，总播放 4.2 万；②粉丝净增 800；③接洽了 2 个商务合作；④账号被限流一次，已申诉。"</span><span class="en"><strong>After:</strong> "You are the writing assistant of a new-media operator (me). Turn the 5 work notes below into a weekly report for my department head, who cares most about data changes and next week's plan. Requirements: under 150 words, three sections — 'results / data highlights / next week's plan' — pragmatic tone, no adjective-stacking. Notes: ① published 3 short videos, 42k total plays; ② net +800 followers; ③ negotiated 2 business partnerships; ④ account got throttled once, appeal filed."</span></p>
+      <p><span class="zh">产出：主管视角的信息排布，数据前置，还主动把"限流申诉"放进了风险提示。直接可用。</span><span class="en">Output: information arranged from the manager's perspective, data up front, and it even placed the "throttle appeal" under risk notes. Usable as-is.</span></p>
 
-      <h3>案例二：做旅行攻略</h3>
-      <p><strong>改前：</strong>"我要去成都玩，帮我做个攻略"</p>
-      <p>产出：宽窄巷子、锦里、大熊猫基地——一份和搜索引擎第一页高度重合的攻略。</p>
-      <p><strong>改后：</strong>"你是一位在成都生活了十年的本地朋友。我们一家三口（孩子 5 岁）下周去成都玩 3 天，预算 3000 元不含住宿，孩子午睡雷打不动（13:00-15:00 要安排回酒店或安静场所）。请按天排行程：上午一个主景点，下午轻松活动，标注每段路程的交通时间和费用，避开网红排队店，推荐本地人常去的苍蝇馆子。输出成表格。"</p>
-      <p>产出：行程自动避开了孩子的午睡时段——这种细节是任何现成攻略都不会为你做的。</p>
+      <h3><span class="zh">案例二：做旅行攻略</span><span class="en">Case 2: Travel Itineraries</span></h3>
+      <p><span class="zh"><strong>改前：</strong>"我要去成都玩，帮我做个攻略"</span><span class="en"><strong>Before:</strong> "I'm going to Chengdu, make me an itinerary"</span></p>
+      <p><span class="zh">产出：宽窄巷子、锦里、大熊猫基地——一份和搜索引擎第一页高度重合的攻略。</span><span class="en">Output: Kuanzhai Alley, Jinli Street, the Panda Base — an itinerary that heavily overlaps page one of any search engine.</span></p>
+      <p><span class="zh"><strong>改后：</strong>"你是一位在成都生活了十年的本地朋友。我们一家三口（孩子 5 岁）下周去成都玩 3 天，预算 3000 元不含住宿，孩子午睡雷打不动（13:00-15:00 要安排回酒店或安静场所）。请按天排行程：上午一个主景点，下午轻松活动，标注每段路程的交通时间和费用，避开网红排队店，推荐本地人常去的苍蝇馆子。输出成表格。"</span><span class="en"><strong>After:</strong> "You are a local friend who has lived in Chengdu for ten years. Our family of three (child aged 5) visits Chengdu for 3 days next week, budget 3,000 RMB excluding lodging. The child's nap is non-negotiable (13:00-15:00 must be back at the hotel or somewhere quiet). Plan day by day: one major sight each morning, relaxed activities each afternoon; note transit time and cost for each leg; skip viral queue-heavy spots; recommend hole-in-the-wall places locals actually go. Output as a table."</span></p>
+      <p><span class="zh">产出：行程自动避开了孩子的午睡时段——这种细节是任何现成攻略都不会为你做的。</span><span class="en">Output: the itinerary automatically worked around the child's nap — a detail no ready-made guide will ever do for you.</span></p>
 
-      <h3>案例三：学新知识</h3>
-      <p><strong>改前：</strong>"给我讲讲什么是通货膨胀"</p>
-      <p>产出：一段正确但枯燥的定义，像教科书第 38 页。</p>
-      <p><strong>改后：</strong>"用'给完全不懂经济的高中生讲课'的方式解释通货膨胀：先用一个菜市场的故事引入，再给出正式定义，然后用这个定义解释'为什么我小时候 5 块钱的一碗面现在要 15 块'，最后留一个检验理解的问题让我回答，你来判断我懂没懂。"</p>
-      <p>产出：故事化引入 + 生活验证 + 反向提问，学习效果完全不是一个量级。最后那个"出题考我"的技巧，是我们测试过的最高性价比学习提示词。</p>
+      <h3><span class="zh">案例三：学新知识</span><span class="en">Case 3: Learning New Things</span></h3>
+      <p><span class="zh"><strong>改前：</strong>"给我讲讲什么是通货膨胀"</span><span class="en"><strong>Before:</strong> "Explain what inflation is"</span></p>
+      <p><span class="zh">产出：一段正确但枯燥的定义，像教科书第 38 页。</span><span class="en">Output: a correct but dry definition, straight out of page 38 of a textbook.</span></p>
+      <p><span class="zh"><strong>改后：</strong>"用'给完全不懂经济的高中生讲课'的方式解释通货膨胀：先用一个菜市场的故事引入，再给出正式定义，然后用这个定义解释'为什么我小时候 5 块钱的一碗面现在要 15 块'，最后留一个检验理解的问题让我回答，你来判断我懂没懂。"</span><span class="en"><strong>After:</strong> "Explain inflation as if teaching a high-schooler who knows zero economics: open with a farmers'-market story, then give the formal definition, then use it to explain 'why the noodle bowl that cost 5 yuan in my childhood now costs 15,' and finish with one comprehension question for me to answer — you judge whether I got it."</span></p>
+      <p><span class="zh">产出：故事化引入 + 生活验证 + 反向提问，学习效果完全不是一个量级。最后那个"出题考我"的技巧，是我们测试过的最高性价比学习提示词。</span><span class="en">Output: story-based intro + real-life verification + reverse quizzing — learning effectiveness in a different league. That final "quiz me" trick is the highest-value learning prompt we've ever tested.</span></p>
 
-      <h2>三个进阶技巧（熟练后再用）</h2>
-      <h3>技巧一：让 AI 先提问再干活</h3>
-      <p>在指令末尾加一句：<strong>"在开始之前，如果有信息缺口，先问我最多 3 个问题"</strong>。AI 会反过来问你"周报给谁看""数据有没有"——把你的遗漏在开工前补齐。这个技巧对复杂任务（方案、分析、长文）尤其有效。</p>
-      <h3>技巧二：分步走，别一口吃成胖子</h3>
-      <p>写长文不要直接说"给我写一篇 3000 字文章"，而是拆三步：①"先给我 3 个标题和对应大纲"；②选定后"按第二份大纲写出初稿"；③"把第二部分改得更口语化"。每步你都有机会纠偏，成品质量远高于一步到位。</p>
-      <h3>技巧三：负向指令要明说</h3>
-      <p>AI 不知道你的雷区。"不要用'首先其次最后'这种套话""不要出现'赋能、抓手、闭环'"——把不要的东西写清楚，比反复描述想要什么更省力。尤其处理 AI 的"翻译腔"和"AI味"时，负向指令立竿见影。</p>
+      <h2><span class="zh">三个进阶技巧（熟练后再用）</span><span class="en">Three Advanced Techniques (For Once You're Comfortable)</span></h2>
+      <h3><span class="zh">技巧一：让 AI 先提问再干活</span><span class="en">Technique 1: Have AI Ask Questions Before Starting</span></h3>
+      <p><span class="zh">在指令末尾加一句：<strong>"在开始之前，如果有信息缺口，先问我最多 3 个问题"</strong>。AI 会反过来问你"周报给谁看""数据有没有"——把你的遗漏在开工前补齐。这个技巧对复杂任务（方案、分析、长文）尤其有效。</span><span class="en">Add one line at the end: <strong>"Before you start, if any information is missing, ask me up to 3 questions first."</strong> AI will ask back "who's the report for?" or "do you have the numbers?" — filling your gaps before work begins. Especially effective for complex tasks (proposals, analyses, long-form writing).</span></p>
+      <h3><span class="zh">技巧二：分步走，别一口吃成胖子</span><span class="en">Technique 2: Work in Steps, Not One Giant Bite</span></h3>
+      <p><span class="zh">写长文不要直接说"给我写一篇 3000 字文章"，而是拆三步：①"先给我 3 个标题和对应大纲"；②选定后"按第二份大纲写出初稿"；③"把第二部分改得更口语化"。每步你都有机会纠偏，成品质量远高于一步到位。</span><span class="en">For long-form writing, don't say "write me a 3,000-word article." Split into three steps: ① "give me 3 titles with outlines"; ② pick one, then "write the first draft from outline #2"; ③ "make section two more conversational." You get to correct course at every step, and the finished quality far outperforms one-shot generation.</span></p>
+      <h3><span class="zh">技巧三：负向指令要明说</span><span class="en">Technique 3: State What You DON'T Want</span></h3>
+      <p><span class="zh">AI 不知道你的雷区。"不要用'首先其次最后'这种套话""不要出现'赋能、抓手、闭环'"——把不要的东西写清楚，比反复描述想要什么更省力。尤其处理 AI 的"翻译腔"和"AI味"时，负向指令立竿见影。</span><span class="en">AI doesn't know your landmines. "No 'firstly-secondly-finally' boilerplate" or "never use the words 'empower,' 'leverage,' 'closed loop'" — spelling out the don'ts takes less effort than endlessly describing the do's. Negative instructions are especially effective against AI's "translationese" and "AI flavor."</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
 
-      <h2>新手 30 分钟练习计划</h2>
+      <h2><span class="zh">新手 30 分钟练习计划</span><span class="en">A 30-Minute Practice Plan for Beginners</span></h2>
       <ol>
-        <li><strong>第 0-10 分钟：</strong>拿你今天真实要处理的一个任务（邮件、总结、攻略都行），按五要素写出完整指令，跑一遍；</li>
-        <li><strong>第 10-20 分钟：</strong>对比产出和你平时的差别，找出缺的要素，补上重跑一次；</li>
-        <li><strong>第 20-30 分钟：</strong>把"先问我 3 个问题"加进指令末尾，感受一次 AI 反向采访你的体验。</li>
+        <li><span class="zh"><strong>第 0-10 分钟：</strong>拿你今天真实要处理的一个任务（邮件、总结、攻略都行），按五要素写出完整指令，跑一遍；</span><span class="en"><strong>Minutes 0-10:</strong> take one task you actually need to handle today (email, summary, itinerary — anything), write a complete instruction with all five elements, and run it;</span></li>
+        <li><span class="zh"><strong>第 10-20 分钟：</strong>对比产出和你平时的差别，找出缺的要素，补上重跑一次；</span><span class="en"><strong>Minutes 10-20:</strong> compare the output with what you usually get, identify the missing element, add it and rerun;</span></li>
+        <li><span class="zh"><strong>第 20-30 分钟：</strong>把"先问我 3 个问题"加进指令末尾，感受一次 AI 反向采访你的体验。</span><span class="en"><strong>Minutes 20-30:</strong> append "ask me up to 3 questions first" to your instruction and experience AI interviewing you.</span></li>
       </ol>
-      <p>做完这三步，你的提问水平就已经超过我们后台收到的大部分提问了。不夸张。</p>
+      <p><span class="zh">做完这三步，你的提问水平就已经超过我们后台收到的大部分提问了。不夸张。</span><span class="en">After these three steps, your prompting will already surpass most of what we receive in our inbox. No exaggeration.</span></p>
 
-      <h2>常见问题 FAQ</h2>
-      <h3>Q：好的提示词需要很长吗？</h3>
-      <p>不需要。我们评测中得分最高的一批提示词普遍在 100-200 字之间——比"帮我写个周报"长，但远没有网上流传的"万字提示词"那么夸张。长提示词的边际收益递减很快，五要素齐了就够。</p>
-      <h3>Q：要不要花钱买"提示词库"？</h3>
-      <p>不建议。网上售卖的提示词合集，90% 的内容就是五要素的不同排列组合。掌握框架之后，你自己就能为任何场景现写提示词——这比背 100 条模板管用。</p>
-      <h3>Q：不同模型的提示词写法有区别吗？</h3>
-      <p>框架通用，风格有微差：推理型模型（如各家旗舰）可以给更简洁的目标型指令，它自己会拆解步骤；轻量模型则更需要你把步骤写明。但五要素框架在所有模型上都成立。</p>
-      <h3>Q：为什么 AI 有时候不听指令？</h3>
-      <p>两个常见原因：①指令之间自相矛盾（既要"100 字以内"又要"包含全部细节"），AI 只能违反一个；②指令埋在长对话的中间，新回合被上下文稀释。解法：把关键要求放在最后重申一遍，或干脆开个新对话。</p>
+      <h2><span class="zh">常见问题 FAQ</span><span class="en">FAQ</span></h2>
+      <h3><span class="zh">Q：好的提示词需要很长吗？</span><span class="en">Q: Do good prompts need to be long?</span></h3>
+      <p><span class="zh">不需要。我们评测中得分最高的一批提示词普遍在 100-200 字之间——比"帮我写个周报"长，但远没有网上流传的"万字提示词"那么夸张。长提示词的边际收益递减很快，五要素齐了就够。</span><span class="en">No. The top-scoring prompts in our tests mostly run 100-200 words — longer than "write me a weekly report," but nowhere near the "10,000-word mega-prompts" circulating online. Marginal returns on length diminish fast; once the five elements are in, you're set.</span></p>
+      <h3><span class="zh">Q：要不要花钱买"提示词库"？</span><span class="en">Q: Should I pay for a "prompt library"?</span></h3>
+      <p><span class="zh">不建议。网上售卖的提示词合集，90% 的内容就是五要素的不同排列组合。掌握框架之后，你自己就能为任何场景现写提示词——这比背 100 条模板管用。</span><span class="en">Not recommended. Of the prompt collections sold online, 90% of the content is just different permutations of the five elements. Once you've internalized the framework, you can write a fresh prompt for any scenario yourself — far more useful than memorizing 100 templates.</span></p>
+      <h3><span class="zh">Q：不同模型的提示词写法有区别吗？</span><span class="en">Q: Does prompt style differ across models?</span></h3>
+      <p><span class="zh">框架通用，风格有微差：推理型模型（如各家旗舰）可以给更简洁的目标型指令，它自己会拆解步骤；轻量模型则更需要你把步骤写明。但五要素框架在所有模型上都成立。</span><span class="en">The framework is universal; the style has nuances: reasoning models (the flagship ones) accept terser goal-style instructions and decompose steps themselves, while lighter models need you to spell out the steps. The five-element framework holds on all of them.</span></p>
+      <h3><span class="zh">Q：为什么 AI 有时候不听指令？</span><span class="en">Q: Why does AI sometimes ignore instructions?</span></h3>
+      <p><span class="zh">两个常见原因：①指令之间自相矛盾（既要"100 字以内"又要"包含全部细节"），AI 只能违反一个；②指令埋在长对话的中间，新回合被上下文稀释。解法：把关键要求放在最后重申一遍，或干脆开个新对话。</span><span class="en">Two common causes: ① your instructions contradict each other (both "under 100 words" and "include every detail") — AI must violate one; ② the instruction is buried mid-conversation and diluted by the context in later turns. The fix: restate the key requirements at the end, or simply start a new chat.</span></p>
 
-      <h2>写在最后</h2>
-      <p>提示词不是玄学，就是把话说清楚的能力。框架给你了，案例给你了，接下来那 30 分钟的练习，得你自己来。等哪天你脱口而出的第一句提问就带着身份和格式，你就再也不需要看任何提示词教程了——包括这篇。</p>
+      <h2><span class="zh">写在最后</span><span class="en">Final Thoughts</span></h2>
+      <p><span class="zh">提示词不是玄学，就是把话说清楚的能力。框架给你了，案例给你了，接下来那 30 分钟的练习，得你自己来。等哪天你脱口而出的第一句提问就带着身份和格式，你就再也不需要看任何提示词教程了——包括这篇。</span><span class="en">Prompting isn't mysticism — it's the ability to say what you mean. The framework is yours, the examples are yours; the 30 minutes of practice, you have to do yourself. The day your very first sentence naturally carries a role and a format, you'll never need another prompt tutorial again — including this one.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
     </div>
   </main>
 
   <div class="author-box">
-<p><strong>主笔：<a href="author.html">阿泽</a></strong> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见<a href="author.html">作者介绍</a>。</p>
+<p><strong><span class="zh">主笔：</span><span class="en">Written by </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></strong><span class="zh"> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见</span><span class="en"> — 10 years in internet content, including two years full-time testing AI tools. Every review on this site follows the same process: use the tool myself for a full week, log real output, time spent and failures, verify specs against official docs, and only then write it up. We accept no paid ranking adjustments and never cover features we haven't gotten working ourselves. More about me and our testing methods on the </span><a href="author.html"><span class="zh">作者介绍</span><span class="en">author page</span></a><span class="zh">。</span><span class="en">.</span></p>
 </div>
 
 <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>AI效率派</h4>
-          <p>我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</p>
+          <h4>AI<span class="zh">效率派</span><span class="en"> Efficiency</span></h4>
+          <p><span class="zh">我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</span><span class="en">We believe AI doesn't replace people — it amplifies them. Every review on this site is written from real hands-on experience.</span></p>
         </div>
         <div>
-          <h4>内容分类</h4>
+          <h4><span class="zh">内容分类</span><span class="en">Categories</span></h4>
           <ul>
-            <li><a href="article-ai-writing.html">AI 写作</a></li>
-            <li><a href="article-ai-video.html">AI 视频</a></li>
-            <li><a href="article-ai-image.html">AI 绘画</a></li>
-            <li><a href="article-ai-office.html">AI 办公</a></li>
+            <li><a href="article-ai-writing.html"><span class="zh">AI 写作</span><span class="en">AI Writing</span></a></li>
+            <li><a href="article-ai-video.html"><span class="zh">AI 视频</span><span class="en">AI Video</span></a></li>
+            <li><a href="article-ai-image.html"><span class="zh">AI 绘画</span><span class="en">AI Art</span></a></li>
+            <li><a href="article-ai-office.html"><span class="zh">AI 办公</span><span class="en">AI Office</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>站点信息</h4>
+          <h4><span class="zh">站点信息</span><span class="en">Site Info</span></h4>
           <ul>
-            <li><a href="about.html">关于我们</a></li>
-            <li><a href="author.html">作者介绍</a></li>
-            <li><a href="contact.html">联系我们</a></li>
-            <li><a href="privacy.html">隐私政策</a></li>
-            <li><a href="sitemap.xml">站点地图</a></li>
+            <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a></li>
+            <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+            <li><a href="contact.html"><span class="zh">联系我们</span><span class="en">Contact</span></a></li>
+            <li><a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></a></li>
+            <li><a href="sitemap.xml"><span class="zh">站点地图</span><span class="en">Sitemap</span></a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 AI效率派 · 保留所有权利</div>
+      <div class="footer-bottom"><span class="zh">© 2026 AI效率派 · 保留所有权利</span><span class="en">© 2026 AI Efficiency Hub · All rights reserved</span></div>
     </div>
   </footer>
+<script src="lang.js"></script>
 </body>
 </html>

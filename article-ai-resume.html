@@ -5,8 +5,8 @@
      crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI 写简历实测：改了 30 份简历后，我总结出 4 个能用的场景和 3 个坑 - AI效率派</title>
-  <meta name="description" content="拿 30 份真实简历做实验，实测 AI 优化简历的 4 个靠谱场景和 3 个常见坑：关键词匹配、量化改写、面试预演、求职信生成，附可直接套用的提问模板。">
+  <title data-zh="AI 写简历实测：改了 30 份简历后，我总结出 4 个能用的场景和 3 个坑 - AI效率派" data-en="AI Resume Writing, Tested: After Rewriting 30 Resumes, 4 Use Cases That Work and 3 Traps to Avoid - AI Efficiency Hub">AI 写简历实测：改了 30 份简历后，我总结出 4 个能用的场景和 3 个坑 - AI效率派</title>
+  <meta name="description" content="拿 30 份真实简历做实验，实测 AI 优化简历的 4 个靠谱场景和 3 个常见坑：关键词匹配、量化改写、面试预演、求职信生成，附可直接套用的提问模板。" data-zh="拿 30 份真实简历做实验，实测 AI 优化简历的 4 个靠谱场景和 3 个常见坑：关键词匹配、量化改写、面试预演、求职信生成，附可直接套用的提问模板。" data-en="An experiment across 30 real resumes: we tested the 4 reliable scenarios and 3 common traps of AI resume optimization — keyword matching, quantified rewrites, interview rehearsal and cover-letter generation, with copy-paste prompt templates.">
   <link rel="canonical" href="https://fontendeasy.github.io/article-ai-resume.html">
   <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -38,119 +38,121 @@
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="index.html">AI<span>效率派</span></a>
+      <a class="logo" href="index.html">AI<span><span class="zh">效率派</span><span class="en">Efficiency</span></span></a>
       <ul class="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="article-ai-writing.html">AI写作</a></li>
-        <li><a href="article-ai-video.html">AI视频</a></li>
-        <li><a href="article-ai-image.html">AI绘画</a></li>
-        <li><a href="author.html">作者介绍</a></li>
-        <li><a href="about.html">关于我们</a></li>
+        <li><a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a></li>
+        <li><a href="article-ai-writing.html"><span class="zh">AI写作</span><span class="en">AI Writing</span></a></li>
+        <li><a href="article-ai-video.html"><span class="zh">AI视频</span><span class="en">AI Video</span></a></li>
+        <li><a href="article-ai-image.html"><span class="zh">AI绘画</span><span class="en">AI Art</span></a></li>
+        <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+        <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About</span></a></li>
       </ul>
+      <button class="lang-toggle" type="button">EN</button>
     </div>
   </header>
 
   <main class="container">
     <div class="article-header">
-      <span class="card-tag">AI 求职</span>
-      <h1>AI 写简历实测：改了 30 份简历后，我总结出 4 个能用的场景和 3 个坑</h1>
-      <div class="article-meta">2026-10-05 · 约 12 分钟阅读 · 主笔：<a href="author.html">阿泽</a></div>
+      <span class="card-tag"><span class="zh">AI 求职</span><span class="en">AI Job Hunting</span></span>
+      <h1><span class="zh">AI 写简历实测：改了 30 份简历后，我总结出 4 个能用的场景和 3 个坑</span><span class="en">AI Resume Writing, Tested: After Rewriting 30 Resumes, 4 Use Cases That Work and 3 Traps to Avoid</span></h1>
+      <div class="article-meta"><span class="zh">2026-10-05 · 约 12 分钟阅读 · 主笔：</span><span class="en">2026-10-05 · 12 min read · By </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></div>
     </div>
 
     <div class="article-body">
-      <p>每年金九银十，后台"AI 能不能帮我改简历"的提问就会暴增。这事关饭碗，容不得半点含糊——所以我没有只测一份，而是找了 30 份真实简历（应届生 10 份、3 年内职场人 10 份、5 年以上老手 10 份），把 AI 能干的事全部过了一遍，每个场景都记录了真实效果和翻车情况。</p>
+      <p><span class="zh">每年金九银十，后台"AI 能不能帮我改简历"的提问就会暴增。这事关饭碗，容不得半点含糊——所以我没有只测一份，而是找了 30 份真实简历（应届生 10 份、3 年内职场人 10 份、5 年以上老手 10 份），把 AI 能干的事全部过了一遍，每个场景都记录了真实效果和翻车情况。</span><span class="en">Every hiring season, questions like "can AI fix my resume?" flood our inbox. This is people's livelihoods at stake — no room for vagueness. So instead of testing one resume, I gathered 30 real ones (10 fresh graduates, 10 professionals with under 3 years of experience, 10 veterans with 5+ years), ran everything AI could possibly do across them, and recorded real results and failures for every scenario.</span></p>
 
-      <p>先说结论：<strong>AI 是目前最便宜也最尽职的"简历教练"，但它当不了"枪手"</strong>。让 AI 帮你优化表达、找出漏洞、模拟面试，效果远超大部分付费简历服务；让 AI 凭空编一份简历，那就是给 HR 送把柄。下面把 4 个能用场景和 3 个坑逐一拆开。</p>
+      <p><span class="zh">先说结论：<strong>AI 是目前最便宜也最尽职的"简历教练"，但它当不了"枪手"</strong>。让 AI 帮你优化表达、找出漏洞、模拟面试，效果远超大部分付费简历服务；让 AI 凭空编一份简历，那就是给 HR 送把柄。下面把 4 个能用场景和 3 个坑逐一拆开。</span><span class="en">The conclusion first: <strong>AI is the cheapest and most dedicated "resume coach" available today, but it can't be your "ghostwriter."</strong> Having AI polish your wording, spot weaknesses and run mock interviews beats most paid resume services; having AI invent a resume from thin air hands HR a reason to reject you. Below, the 4 working scenarios and 3 traps, one by one.</span></p>
 
-      <h2>我的测试方法</h2>
-      <p>测试对象是四个免费可用的通用模型（ChatGPT、DeepSeek、Kimi、豆包），统一用同一套提问方式，验收标准只有一条：<strong>改完的简历拿给两位做过 HR 的朋友盲审，看他们是加分还是起疑</strong>。这个标准很主观，但简历本来就是给人看的，HR 的直觉就是最终裁判。</p>
+      <h2><span class="zh">我的测试方法</span><span class="en">How I Tested</span></h2>
+      <p><span class="zh">测试对象是四个免费可用的通用模型（ChatGPT、DeepSeek、Kimi、豆包），统一用同一套提问方式，验收标准只有一条：<strong>改完的简历拿给两位做过 HR 的朋友盲审，看他们是加分还是起疑</strong>。这个标准很主观，但简历本来就是给人看的，HR 的直觉就是最终裁判。</span><span class="en">I tested four free general-purpose models (ChatGPT, DeepSeek, Kimi, Doubao) with the same set of prompts, and one acceptance criterion only: <strong>the revised resumes went to two friends with HR backgrounds for blind review — did they score it up or grow suspicious?</strong> Subjective, yes, but resumes are read by humans, and HR intuition is the final judge.</span></p>
 
-      <h2>场景一：对着 JD 改关键词——最立竿见影</h2>
-      <p>现在稍微大一点的公司都用 ATS 系统（简历筛选机器人）先过一遍机器筛，而机器筛的核心就是<strong>关键词匹配</strong>。JD 写"用户增长"，你简历写"拉新获客"，人能看懂是同义词，机器直接给你判负分。</p>
-      <p>实测做法：把目标岗位 JD 和你的简历原文同时贴给 AI，问"对照这份 JD，我的简历里哪些表述存在同义但不同词的情况，请逐条列出并给出替换建议"。四个模型都能准确揪出这类问题。其中一位测试者（3 年运营经验）只是把"负责公众号"改成了 JD 原词"内容运营与私域转化"，第二周就多收到了 2 个面试邀约。</p>
-      <div class="tip">💡 提问模板：「这是我的简历：[贴全文]。这是目标岗位的 JD：[贴全文]。请做三件事：1. 找出 JD 中的核心关键词；2. 逐条对照我的简历，指出哪些关键词我具备但表述不一致；3. 只调整措辞，不允许新增我实际没做过的工作内容。」最后一句是防它编内容，很重要。</div>
+      <h2><span class="zh">场景一：对着 JD 改关键词——最立竿见影</span><span class="en">Scenario 1: Matching Keywords to the Job Description — Fastest Payoff</span></h2>
+      <p><span class="zh">现在稍微大一点的公司都用 ATS 系统（简历筛选机器人）先过一遍机器筛，而机器筛的核心就是<strong>关键词匹配</strong>。JD 写"用户增长"，你简历写"拉新获客"，人能看懂是同义词，机器直接给你判负分。</span><span class="en">Any decent-sized company now runs resumes through an ATS (applicant tracking system) first, and the core of that machine screen is <strong>keyword matching</strong>. If the JD says "user growth" and your resume says "user acquisition," a human sees synonyms — the machine scores you down.</span></p>
+      <p><span class="zh">实测做法：把目标岗位 JD 和你的简历原文同时贴给 AI，问"对照这份 JD，我的简历里哪些表述存在同义但不同词的情况，请逐条列出并给出替换建议"。四个模型都能准确揪出这类问题。其中一位测试者（3 年运营经验）只是把"负责公众号"改成了 JD 原词"内容运营与私域转化"，第二周就多收到了 2 个面试邀约。</span><span class="en">The tested approach: paste the target JD and your original resume into AI together and ask "against this JD, which phrasings in my resume are synonymous but worded differently? List each one with a replacement suggestion." All four models catch these accurately. One tester (3 years in operations) simply changed "ran the official WeChat account" to the JD's exact phrase "content operations and private-domain conversion" — and got 2 extra interview invitations the following week.</span></p>
+      <div class="tip">💡 <span class="zh">提问模板：「这是我的简历：[贴全文]。这是目标岗位的 JD：[贴全文]。请做三件事：1. 找出 JD 中的核心关键词；2. 逐条对照我的简历，指出哪些关键词我具备但表述不一致；3. 只调整措辞，不允许新增我实际没做过的工作内容。」最后一句是防它编内容，很重要。</span><span class="en">Prompt template: "Here is my resume: [paste]. Here is the target JD: [paste]. Do three things: 1. Extract the core keywords from the JD; 2. Compare them line by line against my resume and flag any keywords I have but phrase differently; 3. Only adjust wording — never add work content I haven't actually done." That last sentence keeps it from inventing content. It matters.</span></div>
 
-      <h2>场景二：把"职责"改写成"成果"——价值最大</h2>
-      <p>普通人写简历最大的毛病是只写职责不写成果："负责公众号日常运营"——负责了然后呢？粉丝涨了吗？转化了多少？AI 在这件事上是<strong>顶级的追问机器</strong>：你把这段经历贴给它，它会连续问你"运营了多久""期间粉丝从多少涨到多少""有没有单篇数据特别好的"——问完帮你改写成"运营公众号 8 个月，粉丝从 4,200 增长至 11,000，单篇最高阅读 5.6 万"。</p>
-      <p>注意一个分寸：AI 有时会忍不住"帮你圆"，把 4,200 涨到 11,000 自动进位成"增长 160%"还给你加个"超额完成 KPI"。数字必须是你提供的，它只负责组织语言。<strong>你没有的数字，一个都不要让它写。</strong></p>
+      <h2><span class="zh">场景二：把"职责"改写成"成果"——价值最大</span><span class="en">Scenario 2: Rewriting "Duties" as "Results" — Highest Value</span></h2>
+      <p><span class="zh">普通人写简历最大的毛病是只写职责不写成果："负责公众号日常运营"——负责了然后呢？粉丝涨了吗？转化了多少？AI 在这件事上是<strong>顶级的追问机器</strong>：你把这段经历贴给它，它会连续问你"运营了多久""期间粉丝从多少涨到多少""有没有单篇数据特别好的"——问完帮你改写成"运营公众号 8 个月，粉丝从 4,200 增长至 11,000，单篇最高阅读 5.6 万"。</span><span class="en">The biggest flaw in ordinary people's resumes is listing duties without results: "Responsible for daily operations of the WeChat account" — responsible, and then what? Did followers grow? How much conversion? AI is a <strong>world-class interrogation machine</strong> for this: paste in that experience and it will ask in sequence "how long did you run it," "what did followers grow from and to," "was there any standout post" — then rewrite it as "Ran the WeChat account for 8 months, growing followers from 4,200 to 11,000, with a best-performing post at 56,000 reads."</span></p>
+      <p><span class="zh">注意一个分寸：AI 有时会忍不住"帮你圆"，把 4,200 涨到 11,000 自动进位成"增长 160%"还给你加个"超额完成 KPI"。数字必须是你提供的，它只负责组织语言。<strong>你没有的数字，一个都不要让它写。</strong></span><span class="en">One caution: AI sometimes can't resist "rounding out" the story — turning 4,200-to-11,000 into "160% growth" and adding "exceeded KPI." The numbers must come from you; it only organizes the language. <strong>Never let it write a single number you don't have.</strong></span></p>
 
-      <h2>场景三：模拟面试——被低估的隐藏用法</h2>
-      <p>这是本次测试里我认为最被低估的场景。把你的简历和 JD 贴给 AI，说"你是一位严格的目标公司面试官，请基于这份简历对我进行 45 分钟模拟面试，一次只问一个问题，我回答后你要追问细节，并在我答得含糊时标记出来"。</p>
-      <p>实测体验：四位"AI 面试官"都会精准地咬住简历里最虚的部分追问——你写了"主导某项目"，它一定会问"团队几个人、你具体负责哪块、遇到最大的困难是什么"。被它拷打三轮之后，你简历上每一句话都经得起问了。<strong>面试挂掉的人，多数不是能力不行，是没被这么追问过。</strong></p>
+      <h2><span class="zh">场景三：模拟面试——被低估的隐藏用法</span><span class="en">Scenario 3: Mock Interviews — the Underrated Hidden Use</span></h2>
+      <p><span class="zh">这是本次测试里我认为最被低估的场景。把你的简历和 JD 贴给 AI，说"你是一位严格的目标公司面试官，请基于这份简历对我进行 45 分钟模拟面试，一次只问一个问题，我回答后你要追问细节，并在我答得含糊时标记出来"。</span><span class="en">This is the most underrated scenario in the whole test. Paste your resume and the JD into AI and say: "You are a strict interviewer at my target company. Conduct a 45-minute mock interview based on this resume. Ask one question at a time, follow up on details after each answer, and flag wherever I'm vague."</span></p>
+      <p><span class="zh">实测体验：四位"AI 面试官"都会精准地咬住简历里最虚的部分追问——你写了"主导某项目"，它一定会问"团队几个人、你具体负责哪块、遇到最大的困难是什么"。被它拷打三轮之后，你简历上每一句话都经得起问了。<strong>面试挂掉的人，多数不是能力不行，是没被这么追问过。</strong></span><span class="en">In practice, all four "AI interviewers" zeroed in on the weakest parts of the resume — write "led a project" and it will absolutely ask "how big was the team, what exactly were you responsible for, what was the biggest difficulty." After three rounds of this grilling, every line of your resume can withstand questioning. <strong>Most people who fail interviews don't lack ability — they've simply never been questioned like this before.</strong></span></p>
 
-      <h2>场景四：生成求职信/邮件话术——及格但不出彩</h2>
-      <p>让 AI 按 JD 定制求职信、内推请求消息、 salary 谈判邮件，产出质量稳定在"礼貌、通顺、没有硬伤"的水平，比很多人自己憋两小时的强。但想靠它写出"让 HR 眼前一亮"的内容做不到——因为它掌握的信息就只有你贴给它的那些，写出来的东西注定是工整的平均分。建议用法：让它出初稿，你在开头结尾加两句只有你知道的真实细节（比如你对这家公司产品的具体观察）。</p>
+      <h2><span class="zh">场景四：生成求职信/邮件话术——及格但不出彩</span><span class="en">Scenario 4: Cover Letters and Emails — Passable, Never Brilliant</span></h2>
+      <p><span class="zh">让 AI 按 JD 定制求职信、内推请求消息、salary 谈判邮件，产出质量稳定在"礼貌、通顺、没有硬伤"的水平，比很多人自己憋两小时的强。但想靠它写出"让 HR 眼前一亮"的内容做不到——因为它掌握的信息就只有你贴给它的那些，写出来的东西注定是工整的平均分。建议用法：让它出初稿，你在开头结尾加两句只有你知道的真实细节（比如你对这家公司产品的具体观察）。</span><span class="en">Have AI tailor cover letters, referral-request messages or salary-negotiation emails to the JD, and output stays reliably at "polite, fluent, no blunders" — better than what most people squeeze out over two hours. But "make the HR's eyes light up" is beyond it: it only knows what you paste in, so the result is doomed to be a tidy average. Recommended usage: let it draft, then you add one or two true details only you know at the start and end (say, a specific observation about the company's product).</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
 
-      <h2>三个坑：踩中任何一个都可能直接出局</h2>
-      <h3>坑一：编造经历</h3>
-      <p>你只要在对话里露出一点"帮我把这段写得好一点"的暗示，部分模型就会主动帮你升级：普通参与变"核心成员"，课程作业变"独立项目"。HR 背景的朋友一眼就能识别这类表述——真正做过的人会写细节，编出来的人只有形容词。<strong>面试第一个问题就会让你现形，而且进公司后被发现简历造假是可以直接辞退的。</strong></p>
-      <h3>坑二：一股脑贴全简历，不留隐私缓冲</h3>
-      <p>真实姓名、手机号、身份证号这些信息在贴给 AI 前要全部替换成占位符（如"张某""138****"）。功能上毫无影响，但能避免你的个人信息进入第三方服务器。这是习惯问题，养成只要 10 秒。</p>
-      <h3>坑三：AI 味太浓</h3>
-      <p>AI 改写的简历有个通病：排比句多、"赋能""闭环""抓手"满天飞。现在 HR 一天看几十份简历，对这类词汇已经生理性疲劳。改完之后通读一遍，把不像你平时说话方式的词全部换成你自己的话。<strong>简历的终点是让面试官想见你这个人，而不是见一个模板。</strong></p>
+      <h2><span class="zh">三个坑：踩中任何一个都可能直接出局</span><span class="en">Three Traps: Any One of Them Can Knock You Out</span></h2>
+      <h3><span class="zh">坑一：编造经历</span><span class="en">Trap 1: Fabricated Experience</span></h3>
+      <p><span class="zh">你只要在对话里露出一点"帮我把这段写得好一点"的暗示，部分模型就会主动帮你升级：普通参与变"核心成员"，课程作业变"独立项目"。HR 背景的朋友一眼就能识别这类表述——真正做过的人会写细节，编出来的人只有形容词。<strong>面试第一个问题就会让你现形，而且进公司后被发现简历造假是可以直接辞退的。</strong></span><span class="en">Show the slightest hint of "help me make this sound better" and some models will upgrade you unprompted: ordinary participation becomes "core member," a course assignment becomes "independent project." Friends with HR backgrounds spot this instantly — people who actually did the work write details; people who made things up have only adjectives. <strong>The first interview question will expose you, and being caught fabricating a resume after hiring is grounds for immediate dismissal.</strong></span></p>
+      <h3><span class="zh">坑二：一股脑贴全简历，不留隐私缓冲</span><span class="en">Trap 2: Pasting Your Full Resume with No Privacy Buffer</span></h3>
+      <p><span class="zh">真实姓名、手机号、身份证号这些信息在贴给 AI 前要全部替换成占位符（如"张某""138****"）。功能上毫无影响，但能避免你的个人信息进入第三方服务器。这是习惯问题，养成只要 10 秒。</span><span class="en">Replace your real name, phone number and ID number with placeholders (e.g., "Zhang M," "138****") before pasting anything into AI. Zero functional impact, and it keeps your personal information off third-party servers. It's a habit thing — takes 10 seconds to build.</span></p>
+      <h3><span class="zh">坑三：AI 味太浓</span><span class="en">Trap 3: Too Much AI Flavor</span></h3>
+      <p><span class="zh">AI 改写的简历有个通病：排比句多、"赋能""闭环""抓手"满天飞。现在 HR 一天看几十份简历，对这类词汇已经生理性疲劳。改完之后通读一遍，把不像你平时说话方式的词全部换成你自己的话。<strong>简历的终点是让面试官想见你这个人，而不是见一个模板。</strong></span><span class="en">AI-rewritten resumes share a chronic flaw: parallel structures everywhere, buzzwords like "empower," "closed loop" and "leverage" flying all over. HR reads dozens of resumes a day and is physically fatigued by these words. After revising, read it through once and replace anything that doesn't sound like how you actually talk with your own words. <strong>The end goal of a resume is making the interviewer want to meet you — not a template.</strong></span></p>
 
-      <h2>四种场景效果总表</h2>
+      <h2><span class="zh">四种场景效果总表</span><span class="en">Results Summary by Scenario</span></h2>
       <table>
-        <tr><th>场景</th><th>推荐度</th><th>效果</th><th>注意</th></tr>
-        <tr><td>JD 关键词对照</td><td>★★★★★</td><td>直接提升过筛率</td><td>只换措辞，不加内容</td></tr>
-        <tr><td>职责改写为成果</td><td>★★★★★</td><td>简历质感质变</td><td>数字必须自己提供</td></tr>
-        <tr><td>模拟面试拷打</td><td>★★★★☆</td><td>查漏补缺神器</td><td>选一个模型聊透即可</td></tr>
-        <tr><td>求职信/邮件生成</td><td>★★★☆</td><td>稳定及格</td><td>自己加真实细节</td></tr>
-        <tr><td>凭空生成整份简历</td><td>★</td><td>负作用</td><td><strong>不要用</strong></td></tr>
+        <tr><th><span class="zh">场景</span><span class="en">Scenario</span></th><th><span class="zh">推荐度</span><span class="en">Rating</span></th><th><span class="zh">效果</span><span class="en">Effect</span></th><th><span class="zh">注意</span><span class="en">Watch Out</span></th></tr>
+        <tr><td><span class="zh">JD 关键词对照</span><span class="en">JD keyword matching</span></td><td>★★★★★</td><td><span class="zh">直接提升过筛率</span><span class="en">Directly improves screening pass rate</span></td><td><span class="zh">只换措辞，不加内容</span><span class="en">Wording only, no new content</span></td></tr>
+        <tr><td><span class="zh">职责改写为成果</span><span class="en">Duties rewritten as results</span></td><td>★★★★★</td><td><span class="zh">简历质感质变</span><span class="en">Transforms resume quality</span></td><td><span class="zh">数字必须自己提供</span><span class="en">Numbers must come from you</span></td></tr>
+        <tr><td><span class="zh">模拟面试拷打</span><span class="en">Mock interview grilling</span></td><td>★★★★☆</td><td><span class="zh">查漏补缺神器</span><span class="en">Superb for finding gaps</span></td><td><span class="zh">选一个模型聊透即可</span><span class="en">One model, done thoroughly, is enough</span></td></tr>
+        <tr><td><span class="zh">求职信/邮件生成</span><span class="en">Cover letter / email generation</span></td><td>★★★☆</td><td><span class="zh">稳定及格</span><span class="en">Steadily passable</span></td><td><span class="zh">自己加真实细节</span><span class="en">Add real details yourself</span></td></tr>
+        <tr><td><span class="zh">凭空生成整份简历</span><span class="en">Generating a whole resume from nothing</span></td><td>★</td><td><span class="zh">负作用</span><span class="en">Counterproductive</span></td><td><strong><span class="zh">不要用</span><span class="en">Don't</span></strong></td></tr>
       </table>
 
-      <h2>常见问题 FAQ</h2>
-      <h3>Q：用 AI 改简历，会被 HR 或检测工具发现吗？</h3>
-      <p>如果你只是用它优化表述和对照关键词，不会被发现，也不算造假——这和你找朋友帮你看简历没有本质区别。真正的风险在于内容编造和 AI 腔，前面说的两个坑避开即可。目前主流公司不会对简历跑 AI 检测，但对面试一问三不知的人没有耐心。</p>
-      <h3>Q：有没有专门做简历的 AI 工具值得付费？</h3>
-      <p>大部分"AI 简历工具"的付费点在模板和排版，而排版恰恰是你自己用 Word 半小时能解决的事。真正值钱的能力（对照 JD、追问细节、模拟面试）通用对话模型的免费额度全能做到。我的建议：先榨干免费通用模型，不够再考虑付费。</p>
-      <h3>Q：应届生没有成果数据怎么办？</h3>
-      <p>换一种"成果"：课程项目的完成度、社团活动的参与人数、实习里经手的事情量级。AI 同样能帮你追问出这些内容——比如你只记得"办过一场活动"，它会问你"多少人参加、你负责哪部分、有没有可以对比的上一届数据"。数据不分大小，有就比没有强。</p>
-      <h3>Q：中文简历和英文简历可以让 AI 互译吗？</h3>
-      <p>可以，而且效果不错，但英文简历要额外做一步：让 AI 按"动词开头、无主语、量化结果"的英文简历惯例重写，而不是逐句直译。直译出来的中式英文简历在外企 HR 眼里非常明显。</p>
+      <h2><span class="zh">常见问题 FAQ</span><span class="en">FAQ</span></h2>
+      <h3><span class="zh">Q：用 AI 改简历，会被 HR 或检测工具发现吗？</span><span class="en">Q: Will HR or detection tools catch AI-revised resumes?</span></h3>
+      <p><span class="zh">如果你只是用它优化表述和对照关键词，不会被发现，也不算造假——这和你找朋友帮你看简历没有本质区别。真正的风险在于内容编造和 AI 腔，前面说的两个坑避开即可。目前主流公司不会对简历跑 AI 检测，但对面试一问三不知的人没有耐心。</span><span class="en">If you only use it to polish phrasing and match keywords, no — and it isn't dishonest; it's no different in kind from having a friend review your resume. The real risks are fabricated content and AI-sounding prose — avoid the two traps above. Mainstream companies don't run AI detection on resumes today, but they have no patience for candidates who can't answer questions about their own experience.</span></p>
+      <h3><span class="zh">Q：有没有专门做简历的 AI 工具值得付费？</span><span class="en">Q: Are any dedicated AI resume tools worth paying for?</span></h3>
+      <p><span class="zh">大部分"AI 简历工具"的付费点在模板和排版，而排版恰恰是你自己用 Word 半小时能解决的事。真正值钱的能力（对照 JD、追问细节、模拟面试）通用对话模型的免费额度全能做到。我的建议：先榨干免费通用模型，不够再考虑付费。</span><span class="en">Most "AI resume tools" charge for templates and layout — which is exactly what you can do yourself in Word in half an hour. The genuinely valuable capabilities (JD matching, detail probing, mock interviews) are all doable within free general-purpose model quotas. My advice: squeeze the free general models dry first; only consider paying when they're not enough.</span></p>
+      <h3><span class="zh">Q：应届生没有成果数据怎么办？</span><span class="en">Q: What if, as a fresh graduate, I have no result metrics?</span></h3>
+      <p><span class="zh">换一种"成果"：课程项目的完成度、社团活动的参与人数、实习里经手的事情量级。AI 同样能帮你追问出这些内容——比如你只记得"办过一场活动"，它会问你"多少人参加、你负责哪部分、有没有可以对比的上一届数据"。数据不分大小，有就比没有强。</span><span class="en">Redefine "results": course project completion, club event attendance, the scale of what you handled in an internship. AI can probe these out of you too — if you only remember "organized an event," it will ask "how many attendees, which part were you responsible for, is there comparable data from the previous year." Metrics big or small, having them beats not having them.</span></p>
+      <h3><span class="zh">Q：中文简历和英文简历可以让 AI 互译吗？</span><span class="en">Q: Can AI translate between my Chinese and English resumes?</span></h3>
+      <p><span class="zh">可以，而且效果不错，但英文简历要额外做一步：让 AI 按"动词开头、无主语、量化结果"的英文简历惯例重写，而不是逐句直译。直译出来的中式英文简历在外企 HR 眼里非常明显。</span><span class="en">Yes, and it works well — but add one extra step for the English version: have AI rewrite it following English resume conventions ("verb-first, no subject, quantified results") rather than translating sentence by sentence. A literal translation reads unmistakably as Chinese-style English to HR at multinational companies.</span></p>
 
-      <h2>写在最后</h2>
-      <p>30 份简历改下来，我最大的感受是：AI 没有让"写简历"变简单，它让"想清楚自己做过什么"变得无处可逃。它追问的每一个"然后呢"，都是你本来就该在面试前想明白的问题。<strong>用 AI 当教练，别用它当枪手</strong>——前者帮你拿下 offer，后者帮你拿下背调事故。</p>
+      <h2><span class="zh">写在最后</span><span class="en">Final Thoughts</span></h2>
+      <p><span class="zh">30 份简历改下来，我最大的感受是：AI 没有让"写简历"变简单，它让"想清楚自己做过什么"变得无处可逃。它追问的每一个"然后呢"，都是你本来就该在面试前想明白的问题。<strong>用 AI 当教练，别用它当枪手</strong>——前者帮你拿下 offer，后者帮你拿下背调事故。</span><span class="en">After revising 30 resumes, my biggest realization: AI hasn't made "writing a resume" easier — it has made "thinking clearly about what you've actually done" impossible to dodge. Every "and then what?" it asks is a question you should have answered for yourself before the interview anyway. <strong>Use AI as a coach, never as a ghostwriter</strong> — the former wins you offers; the latter wins you a background-check incident.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
     </div>
   </main>
 
   <div class="author-box">
-<p><strong>主笔：<a href="author.html">阿泽</a></strong> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见<a href="author.html">作者介绍</a>。</p>
+<p><strong><span class="zh">主笔：</span><span class="en">Written by </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></strong><span class="zh"> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见</span><span class="en"> — 10 years in internet content, including two years full-time testing AI tools. Every review on this site follows the same process: use the tool myself for a full week, log real output, time spent and failures, verify specs against official docs, and only then write it up. We accept no paid ranking adjustments and never cover features we haven't gotten working ourselves. More about me and our testing methods on the </span><a href="author.html"><span class="zh">作者介绍</span><span class="en">author page</span></a><span class="zh">。</span><span class="en">.</span></p>
 </div>
 
 <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>AI效率派</h4>
-          <p>我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</p>
+          <h4>AI<span class="zh">效率派</span><span class="en"> Efficiency</span></h4>
+          <p><span class="zh">我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</span><span class="en">We believe AI doesn't replace people — it amplifies them. Every review on this site is written from real hands-on experience.</span></p>
         </div>
         <div>
-          <h4>内容分类</h4>
+          <h4><span class="zh">内容分类</span><span class="en">Categories</span></h4>
           <ul>
-            <li><a href="article-ai-writing.html">AI 写作</a></li>
-            <li><a href="article-ai-video.html">AI 视频</a></li>
-            <li><a href="article-ai-image.html">AI 绘画</a></li>
-            <li><a href="article-ai-office.html">AI 办公</a></li>
+            <li><a href="article-ai-writing.html"><span class="zh">AI 写作</span><span class="en">AI Writing</span></a></li>
+            <li><a href="article-ai-video.html"><span class="zh">AI 视频</span><span class="en">AI Video</span></a></li>
+            <li><a href="article-ai-image.html"><span class="zh">AI 绘画</span><span class="en">AI Art</span></a></li>
+            <li><a href="article-ai-office.html"><span class="zh">AI 办公</span><span class="en">AI Office</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>站点信息</h4>
+          <h4><span class="zh">站点信息</span><span class="en">Site Info</span></h4>
           <ul>
-            <li><a href="about.html">关于我们</a></li>
-            <li><a href="author.html">作者介绍</a></li>
-            <li><a href="contact.html">联系我们</a></li>
-            <li><a href="privacy.html">隐私政策</a></li>
-            <li><a href="sitemap.xml">站点地图</a></li>
+            <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a></li>
+            <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+            <li><a href="contact.html"><span class="zh">联系我们</span><span class="en">Contact</span></a></li>
+            <li><a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></a></li>
+            <li><a href="sitemap.xml"><span class="zh">站点地图</span><span class="en">Sitemap</span></a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 AI效率派 · 保留所有权利</div>
+      <div class="footer-bottom"><span class="zh">© 2026 AI效率派 · 保留所有权利</span><span class="en">© 2026 AI Efficiency Hub · All rights reserved</span></div>
     </div>
   </footer>
+<script src="lang.js"></script>
 </body>
 </html>

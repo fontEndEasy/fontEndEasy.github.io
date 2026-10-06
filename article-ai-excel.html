@@ -5,8 +5,8 @@
      crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>别再手动做表了：AI 处理 Excel 的 5 种真实用法实测 - AI效率派</title>
-  <meta name="description" content="用三张真实工作表格，实测 AI 处理 Excel 的五种用法：公式生成、数据清洗、透视表、图表选择、批量拆分。告诉你哪种最省时间、哪种坑最多。">
+  <title data-zh="别再手动做表了：AI 处理 Excel 的 5 种真实用法实测 - AI效率派" data-en="Stop Building Spreadsheets by Hand: 5 Real-World Ways to Use AI with Excel, Tested - AI Efficiency Hub">别再手动做表了：AI 处理 Excel 的 5 种真实用法实测 - AI效率派</title>
+  <meta name="description" content="用三张真实工作表格，实测 AI 处理 Excel 的五种用法：公式生成、数据清洗、透视表、图表选择、批量拆分。告诉你哪种最省时间、哪种坑最多。" data-zh="用三张真实工作表格，实测 AI 处理 Excel 的五种用法：公式生成、数据清洗、透视表、图表选择、批量拆分。告诉你哪种最省时间、哪种坑最多。" data-en="Using three real workbooks, we tested five ways of using AI with Excel: formula generation, data cleaning, pivot tables, chart selection and batch splitting — which saves the most time, and which has the most pitfalls.">
   <link rel="canonical" href="https://fontendeasy.github.io/article-ai-excel.html">
   <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -38,135 +38,137 @@
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="index.html">AI<span>效率派</span></a>
+      <a class="logo" href="index.html">AI<span><span class="zh">效率派</span><span class="en">Efficiency</span></span></a>
       <ul class="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="article-ai-writing.html">AI写作</a></li>
-        <li><a href="article-ai-video.html">AI视频</a></li>
-        <li><a href="article-ai-image.html">AI绘画</a></li>
-        <li><a href="author.html">作者介绍</a></li>
-        <li><a href="about.html">关于我们</a></li>
+        <li><a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a></li>
+        <li><a href="article-ai-writing.html"><span class="zh">AI写作</span><span class="en">AI Writing</span></a></li>
+        <li><a href="article-ai-video.html"><span class="zh">AI视频</span><span class="en">AI Video</span></a></li>
+        <li><a href="article-ai-image.html"><span class="zh">AI绘画</span><span class="en">AI Art</span></a></li>
+        <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+        <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About</span></a></li>
       </ul>
+      <button class="lang-toggle" type="button">EN</button>
     </div>
   </header>
 
   <main class="container">
     <div class="article-header">
-      <span class="card-tag">AI 办公</span>
-      <h1>别再手动做表了：AI 处理 Excel 的 5 种真实用法实测</h1>
-      <div class="article-meta">2026-09-06 · 约 11 分钟阅读 · 主笔：<a href="author.html">阿泽</a></div>
+      <span class="card-tag"><span class="zh">AI 办公</span><span class="en">AI Office</span></span>
+      <h1><span class="zh">别再手动做表了：AI 处理 Excel 的 5 种真实用法实测</span><span class="en">Stop Building Spreadsheets by Hand: 5 Real-World Ways to Use AI with Excel, Tested</span></h1>
+      <div class="article-meta"><span class="zh">2026-09-06 · 约 11 分钟阅读 · 主笔：</span><span class="en">2026-09-06 · 11 min read · By </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></div>
     </div>
 
     <div class="article-body">
-      <p>后台被问得最多的一类问题不是"哪个 AI 最好"，而是<strong>"AI 能不能帮我处理表格"</strong>。这很好理解：写作错了能改，表格错了可能直接影响工资和报表。为了回答这个问题，我拿三张真实的工作表格（一张 1200 行的销售流水、一张 80 列的库存表、一张多 sheet 合并的月度汇总），把目前主流的五种"AI + Excel"用法全部跑了一遍，每一种都记录了真实耗时和出错情况。</p>
+      <p><span class="zh">后台被问得最多的一类问题不是"哪个 AI 最好"，而是<strong>"AI 能不能帮我处理表格"</strong>。这很好理解：写作错了能改，表格错了可能直接影响工资和报表。为了回答这个问题，我拿三张真实的工作表格（一张 1200 行的销售流水、一张 80 列的库存表、一张多 sheet 合并的月度汇总），把目前主流的五种"AI + Excel"用法全部跑了一遍，每一种都记录了真实耗时和出错情况。</span><span class="en">The most common question in our inbox isn't "which AI is best" — it's <strong>"can AI handle my spreadsheets?"</strong> Understandable: mistakes in writing can be edited, but spreadsheet mistakes hit payrolls and reports directly. To answer it, I took three real workbooks (a 1,200-row sales ledger, an 80-column inventory table, and a multi-sheet monthly rollup), ran all five mainstream "AI + Excel" approaches on them, and logged real time spent and errors for each.</span></p>
 
-      <p>先给结论：<strong>AI 处理 Excel 已经完全可用，但五种用法的可靠度差异极大</strong>——公式生成接近满分，数据清洗有惊喜也有坑，而"让 AI 直接读整张表下结论"这件事，目前仍然不建议。</p>
+      <p><span class="zh">先给结论：<strong>AI 处理 Excel 已经完全可用，但五种用法的可靠度差异极大</strong>——公式生成接近满分，数据清洗有惊喜也有坑，而"让 AI 直接读整张表下结论"这件事，目前仍然不建议。</span><span class="en">The conclusion first: <strong>AI with Excel is fully usable now, but reliability varies enormously across the five approaches</strong> — formula generation is near-perfect, data cleaning has both surprises and traps, and "letting AI read the entire table and draw conclusions" is still not recommended today.</span></p>
 
-      <h2>我测了什么、怎么测的</h2>
-      <p>测试对象是三类最常见的入口：</p>
+      <h2><span class="zh">我测了什么、怎么测的</span><span class="en">What and How I Tested</span></h2>
+      <p><span class="zh">测试对象是三类最常见的入口：</span><span class="en">I tested the three most common entry points:</span></p>
       <ul>
-        <li><strong>通用对话模型</strong>：ChatGPT、DeepSeek、Kimi——把表格或需求贴进对话框；</li>
-        <li><strong>办公套件内置 AI</strong>：WPS AI、Excel 里的 Copilot——在表格软件内部直接调用；</li>
-        <li><strong>代码路线</strong>：让 AI 写 Python 脚本（pandas）处理表格，本地运行。</li>
+        <li><span class="zh"><strong>通用对话模型</strong>：ChatGPT、DeepSeek、Kimi——把表格或需求贴进对话框；</span><span class="en"><strong>General chat models</strong>: ChatGPT, DeepSeek, Kimi — pasting tables or requirements into a chat window;</span></li>
+        <li><span class="zh"><strong>办公套件内置 AI</strong>：WPS AI、Excel 里的 Copilot——在表格软件内部直接调用；</span><span class="en"><strong>Built-in office AI</strong>: WPS AI, Copilot in Excel — invoked inside the spreadsheet software itself;</span></li>
+        <li><span class="zh"><strong>代码路线</strong>：让 AI 写 Python 脚本（pandas）处理表格，本地运行。</span><span class="en"><strong>The code route</strong>: having AI write Python scripts (pandas) to process the table, run locally.</span></li>
       </ul>
-      <p>统一计时、统一验收标准：<strong>结果必须和人工核对过的"标准答案"完全一致才算通过</strong>，部分正确记为半失败。这个标准很苛刻，但表格场景就该苛刻。</p>
+      <p><span class="zh">统一计时、统一验收标准：<strong>结果必须和人工核对过的"标准答案"完全一致才算通过</strong>，部分正确记为半失败。这个标准很苛刻，但表格场景就该苛刻。</span><span class="en">Uniform timing, uniform acceptance criteria: <strong>a result only passes if it exactly matches a human-verified "answer key"</strong> — partially correct counts as half-failed. Harsh, but spreadsheet work deserves harsh standards.</span></p>
 
-      <h2>用法一：公式生成——最值得立刻用起来</h2>
-      <p>场景：1200 行销售流水里，要算"每个销售员在华东区的季度提成（阶梯比例）"。我以前写这种多层嵌套 IF 要调试二十分钟，现在把列名和规则描述给 AI，十秒钟拿到公式，复制进 Excel 一次通过。</p>
-      <p>实测三个模型给的公式都能直接用，差距在于<strong>出错后的自我修正能力</strong>：我故意把一列列名说错，ChatGPT 和 DeepSeek 会指出"你给的列名在表里不存在，是不是指 XX"，Kimi 直接按错误列名生成了公式。所以记住一条经验：<strong>描述需求时把表头原样复制过去，不要手打</strong>。</p>
-      <div class="tip">💡 提问模板：「我有一张 Excel 表，列名有：日期、销售员、区域、金额、毛利（原样粘贴表头）。我想新增一列计算 XX，规则是 XX。请给我可以直接粘贴进 Excel 的公式，并逐段解释这个公式的作用。」最后那个"逐段解释"很重要——能看懂，才敢用。</div>
+      <h2><span class="zh">用法一：公式生成——最值得立刻用起来</span><span class="en">Use 1: Formula Generation — Start Using This Today</span></h2>
+      <p><span class="zh">场景：1200 行销售流水里，要算"每个销售员在华东区的季度提成（阶梯比例）"。我以前写这种多层嵌套 IF 要调试二十分钟，现在把列名和规则描述给 AI，十秒钟拿到公式，复制进 Excel 一次通过。</span><span class="en">Scenario: in a 1,200-row sales ledger, calculate "each salesperson's quarterly commission in East China (tiered rates)." This kind of nested IF used to cost me twenty minutes of debugging; now I paste the column names and rules into AI, get a formula in ten seconds, and it works on the first paste into Excel.</span></p>
+      <p><span class="zh">实测三个模型给的公式都能直接用，差距在于<strong>出错后的自我修正能力</strong>：我故意把一列列名说错，ChatGPT 和 DeepSeek 会指出"你给的列名在表里不存在，是不是指 XX"，Kimi 直接按错误列名生成了公式。所以记住一条经验：<strong>描述需求时把表头原样复制过去，不要手打</strong>。</span><span class="en">All three models' formulas worked directly; the difference was <strong>self-correction when something goes wrong</strong>: I deliberately misnamed a column — ChatGPT and DeepSeek flagged "this column doesn't exist, do you mean XX," while Kimi generated the formula against the wrong name. So remember one lesson: <strong>when describing your needs, copy-paste the headers exactly — never retype them</strong>.</span></p>
+      <div class="tip">💡 <span class="zh">提问模板：「我有一张 Excel 表，列名有：日期、销售员、区域、金额、毛利（原样粘贴表头）。我想新增一列计算 XX，规则是 XX。请给我可以直接粘贴进 Excel 的公式，并逐段解释这个公式的作用。」最后那个"逐段解释"很重要——能看懂，才敢用。</span><span class="en">Prompt template: "I have an Excel sheet with columns: Date, Salesperson, Region, Amount, Gross Profit (paste headers exactly). I want to add a column that computes XX, with rules XX. Give me a formula I can paste directly into Excel, and explain what each part does." That "explain each part" at the end matters — you only trust what you can understand.</span></div>
 
-      <h2>用法二：数据清洗——惊喜最大，坑也最多</h2>
-      <p>场景：80 列库存表，要统一"规格"列的写法（有人填"500ml"，有人填"500ML"，有人填"0.5L"），并把重复SKU合并。这是最脏最烦的活，也正是 AI 的甜点区。</p>
-      <p>结果分两档：</p>
+      <h2><span class="zh">用法二：数据清洗——惊喜最大，坑也最多</span><span class="en">Use 2: Data Cleaning — Biggest Surprise, Most Traps</span></h2>
+      <p><span class="zh">场景：80 列库存表，要统一"规格"列的写法（有人填"500ml"，有人填"500ML"，有人填"0.5L"），并把重复SKU合并。这是最脏最烦的活，也正是 AI 的甜点区。</span><span class="en">Scenario: an 80-column inventory table where the "spec" column needs standardizing (some entries say "500ml," some "500ML," some "0.5L") and duplicate SKUs need merging. The dirtiest, most tedious job — and exactly AI's sweet spot.</span></p>
+      <p><span class="zh">结果分两档：</span><span class="en">The results fell into two tiers:</span></p>
       <ul>
-        <li><strong>代码路线（AI 写 pandas 脚本）表现最好</strong>：规则讲清楚后，清洗 1200 行只要几秒，且规则可复用——下个月同款表直接重跑脚本；</li>
-        <li><strong>对话里直接贴数据让 AI 改</strong>：300 行以内基本靠谱，但到 800 行以上开始出现"漏改"和"幻觉出不存在的行"，数量核对不上。原因很简单：长表格会超出模型的处理窗口，它会<strong>默默截断而不会告诉你</strong>。</li>
+        <li><span class="zh"><strong>代码路线（AI 写 pandas 脚本）表现最好</strong>：规则讲清楚后，清洗 1200 行只要几秒，且规则可复用——下个月同款表直接重跑脚本；</span><span class="en"><strong>The code route (AI-written pandas scripts) performed best</strong>: once the rules are stated clearly, cleaning 1,200 rows takes seconds, and the rules are reusable — next month's identical table just reruns the script;</span></li>
+        <li><span class="zh"><strong>对话里直接贴数据让 AI 改</strong>：300 行以内基本靠谱，但到 800 行以上开始出现"漏改"和"幻觉出不存在的行"，数量核对不上。原因很简单：长表格会超出模型的处理窗口，它会<strong>默默截断而不会告诉你</strong>。</span><span class="en"><strong>Pasting data directly into chat for AI to fix</strong>: reliable up to about 300 rows, but beyond 800 rows it starts "missing edits" and "hallucinating rows that don't exist," with counts that don't reconcile. The reason is simple: long tables exceed the model's processing window, and it <strong>silently truncates without telling you</strong>.</span></li>
       </ul>
-      <p>这是本次实测最重要的安全提示：<strong>凡是让 AI 直接改数据的场景，改完第一件事是核对行数</strong>。行数对不上，说明它没处理完，别直接用。</p>
+      <p><span class="zh">这是本次实测最重要的安全提示：<strong>凡是让 AI 直接改数据的场景，改完第一件事是核对行数</strong>。行数对不上，说明它没处理完，别直接用。</span><span class="en">The most important safety tip from this whole test: <strong>whenever AI edits data directly, the first thing to do afterward is verify the row count</strong>. If the count doesn't match, it didn't finish processing — don't use the output.</span></p>
 
-      <h2>用法三：透视表和数据汇总——讲需求比动手快</h2>
-      <p>让 AI 直接产出透视表不现实（它给不了可交互的表），但让它<strong>告诉你怎么建这个透视表</strong>非常高效。我问"我想看每个区域每个月的毛利趋势，字段该怎么拖"，它给出的步骤比官方文档清楚得多，还顺手建议我用"日期按月分组"这个我根本不知道的功能。</p>
-      <p>另外，多 sheet 汇总（把 12 个月度 sheet 合并成年度总表）这种体力活，代码路线依然碾压：一句"帮我写个脚本合并所有 sheet 并加一列标注月份"，两分钟解决过去一下午的工作。</p>
+      <h2><span class="zh">用法三：透视表和数据汇总——讲需求比动手快</span><span class="en">Use 3: Pivot Tables and Aggregation — Asking Beats Doing</span></h2>
+      <p><span class="zh">让 AI 直接产出透视表不现实（它给不了可交互的表），但让它<strong>告诉你怎么建这个透视表</strong>非常高效。我问"我想看每个区域每个月的毛利趋势，字段该怎么拖"，它给出的步骤比官方文档清楚得多，还顺手建议我用"日期按月分组"这个我根本不知道的功能。</span><span class="en">Having AI produce a pivot table directly isn't realistic (it can't give you an interactive table), but having it <strong>tell you how to build the pivot table</strong> is extremely efficient. I asked "I want gross-profit trends by region by month — how should I drag the fields?" and the steps it gave were clearer than the official docs; it even suggested "group dates by month," a feature I didn't know existed.</span></p>
+      <p><span class="zh">另外，多 sheet 汇总（把 12 个月度 sheet 合并成年度总表）这种体力活，代码路线依然碾压：一句"帮我写个脚本合并所有 sheet 并加一列标注月份"，两分钟解决过去一下午的工作。</span><span class="en">And for grunt work like multi-sheet rollups (merging 12 monthly sheets into a yearly table), the code route crushes it as usual: one sentence — "write a script to merge all sheets and add a column tagging the month" — and two minutes replaces an entire afternoon.</span></p>
 
-      <h2>用法四：图表选择——被低估的用法</h2>
-      <p>很多人卡在"数据有了但不知道用什么图"。我把同一份数据丢给 AI 问"这份数据最适合怎么呈现"，它给的建议（用堆叠柱状图看区域构成、用折线图看趋势、并解释为什么不该用饼图）已经达到熟练数据分析师的水平。这个用法零风险——它只是建议，图还是你自己拖。</p>
+      <h2><span class="zh">用法四：图表选择——被低估的用法</span><span class="en">Use 4: Chart Selection — Underrated</span></h2>
+      <p><span class="zh">很多人卡在"数据有了但不知道用什么图"。我把同一份数据丢给 AI 问"这份数据最适合怎么呈现"，它给的建议（用堆叠柱状图看区域构成、用折线图看趋势、并解释为什么不该用饼图）已经达到熟练数据分析师的水平。这个用法零风险——它只是建议，图还是你自己拖。</span><span class="en">Many people get stuck at "I have the data but don't know which chart to use." I gave the same data to AI and asked "how should this best be presented?" — its advice (stacked bars for regional composition, line charts for trends, plus an explanation of why pie charts don't fit) was at the level of a skilled data analyst. Zero risk with this one — it's only advice; you still drag the chart yourself.</span></p>
 
-      <h2>用法五：直接读表下结论——目前不要用</h2>
-      <p>我让 AI"分析这张销售表，告诉我哪些销售员表现异常"。三个模型都给出了看起来很专业的结论，但我逐条核对后发现：<strong>数字是编的</strong>。1200 行数据超出了它的实际读取能力，它基于前几十行"猜"出了整体趋势，语气还特别自信。这是 AI 处理表格最危险的场景——错误结论披着分析报告的外衣。</p>
-      <p>替代方案：先让 AI 写公式或脚本算出真实的聚合数字（区域汇总、人均单量），再把这些<strong>小结果</strong>贴给 AI 解读。数据它算不了，但解读它很擅长。</p>
+      <h2><span class="zh">用法五：直接读表下结论——目前不要用</span><span class="en">Use 5: Reading the Whole Table and Drawing Conclusions — Don't, For Now</span></h2>
+      <p><span class="zh">我让 AI"分析这张销售表，告诉我哪些销售员表现异常"。三个模型都给出了看起来很专业的结论，但我逐条核对后发现：<strong>数字是编的</strong>。1200 行数据超出了它的实际读取能力，它基于前几十行"猜"出了整体趋势，语气还特别自信。这是 AI 处理表格最危险的场景——错误结论披着分析报告的外衣。</span><span class="en">I asked AI to "analyze this sales table and tell me which salespeople look anomalous." All three models produced professional-looking conclusions — but on line-by-line verification: <strong>the numbers were invented</strong>. The 1,200 rows exceeded what it could actually read; it "guessed" the overall trend from the first few dozen rows, in an extremely confident tone. This is the most dangerous AI-with-spreadsheets scenario — wrong conclusions dressed up as an analysis report.</span></p>
+      <p><span class="zh">替代方案：先让 AI 写公式或脚本算出真实的聚合数字（区域汇总、人均单量），再把这些<strong>小结果</strong>贴给 AI 解读。数据它算不了，但解读它很擅长。</span><span class="en">The alternative: first have AI write formulas or scripts that compute the real aggregate numbers (regional totals, orders per person), then paste those <strong>small results</strong> back to AI for interpretation. It can't crunch the data, but it's excellent at interpreting it.</span></p>
 
-      <h2>五种用法可靠性总表</h2>
+      <h2><span class="zh">五种用法可靠性总表</span><span class="en">Reliability Summary of the Five Uses</span></h2>
       <table>
-        <tr><th>用法</th><th>可靠度</th><th>效率提升</th><th>注意事项</th></tr>
-        <tr><td>公式生成</td><td>★★★★★</td><td>10 倍以上</td><td>表头原样复制，别手打</td></tr>
-        <tr><td>数据清洗（代码路线）</td><td>★★★★☆</td><td>20 倍以上</td><td>先小批量试跑再全量</td></tr>
-        <tr><td>数据清洗（对话直贴）</td><td>★★☆</td><td>3 倍</td><td>300 行以内，改完核对行数</td></tr>
-        <tr><td>透视表咨询</td><td>★★★★★</td><td>3-5 倍</td><td>无风险，放心问</td></tr>
-        <tr><td>图表选择建议</td><td>★★★★★</td><td>—</td><td>无风险，放心问</td></tr>
-        <tr><td>直接读表下结论</td><td>★</td><td>负提升</td><td><strong>暂不要用</strong>，先算后解读</td></tr>
+        <tr><th><span class="zh">用法</span><span class="en">Use</span></th><th><span class="zh">可靠度</span><span class="en">Reliability</span></th><th><span class="zh">效率提升</span><span class="en">Efficiency Gain</span></th><th><span class="zh">注意事项</span><span class="en">Watch Out</span></th></tr>
+        <tr><td><span class="zh">公式生成</span><span class="en">Formula generation</span></td><td>★★★★★</td><td><span class="zh">10 倍以上</span><span class="en">10x+</span></td><td><span class="zh">表头原样复制，别手打</span><span class="en">Copy-paste headers, never retype</span></td></tr>
+        <tr><td><span class="zh">数据清洗（代码路线）</span><span class="en">Data cleaning (code route)</span></td><td>★★★★☆</td><td><span class="zh">20 倍以上</span><span class="en">20x+</span></td><td><span class="zh">先小批量试跑再全量</span><span class="en">Test on a small batch first</span></td></tr>
+        <tr><td><span class="zh">数据清洗（对话直贴）</span><span class="en">Data cleaning (pasted in chat)</span></td><td>★★☆</td><td><span class="zh">3 倍</span><span class="en">3x</span></td><td><span class="zh">300 行以内，改完核对行数</span><span class="en">Under 300 rows; verify row count after</span></td></tr>
+        <tr><td><span class="zh">透视表咨询</span><span class="en">Pivot-table consulting</span></td><td>★★★★★</td><td><span class="zh">3-5 倍</span><span class="en">3-5x</span></td><td><span class="zh">无风险，放心问</span><span class="en">No risk, ask freely</span></td></tr>
+        <tr><td><span class="zh">图表选择建议</span><span class="en">Chart-selection advice</span></td><td>★★★★★</td><td>—</td><td><span class="zh">无风险，放心问</span><span class="en">No risk, ask freely</span></td></tr>
+        <tr><td><span class="zh">直接读表下结论</span><span class="en">Reading whole table for conclusions</span></td><td>★</td><td><span class="zh">负提升</span><span class="en">Negative</span></td><td><strong><span class="zh">暂不要用</span><span class="en">Don't use yet</span></strong><span class="zh">，先算后解读</span><span class="en"> — compute first, interpret after</span></td></tr>
       </table>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
 
-      <h2>新手行动建议</h2>
-      <p>如果你今天就想上手，按这个顺序投入，收益最快：</p>
+      <h2><span class="zh">新手行动建议</span><span class="en">Action Plan for Beginners</span></h2>
+      <p><span class="zh">如果你今天就想上手，按这个顺序投入，收益最快：</span><span class="en">If you want to start today, invest in this order for the fastest payoff:</span></p>
       <ol>
-        <li><strong>第一天：</strong>把最近一次写公式卡壳的场景，用上面的提问模板丢给 AI，体验一次"十秒拿到公式"；</li>
-        <li><strong>第一周：</strong>找一张要清洗的表，先贴 100 行试对话路线，感受能力边界；</li>
-        <li><strong>第二周起：</strong>让 AI 教你第一个 pandas 脚本。不用学编程，把脚本当"可复用的清洗配方"攒下来，两个月后你会有一个自己的配方库。</li>
+        <li><span class="zh"><strong>第一天：</strong>把最近一次写公式卡壳的场景，用上面的提问模板丢给 AI，体验一次"十秒拿到公式"；</span><span class="en"><strong>Day one:</strong> take the scenario where you last got stuck writing a formula, feed it to AI with the template above, and experience "formula in ten seconds" once;</span></li>
+        <li><span class="zh"><strong>第一周：</strong>找一张要清洗的表，先贴 100 行试对话路线，感受能力边界；</span><span class="en"><strong>Week one:</strong> find a table that needs cleaning, paste the first 100 rows into chat, and feel out the capability boundary;</span></li>
+        <li><span class="zh"><strong>第二周起：</strong>让 AI 教你第一个 pandas 脚本。不用学编程，把脚本当"可复用的清洗配方"攒下来，两个月后你会有一个自己的配方库。</span><span class="en"><strong>From week two:</strong> have AI teach you your first pandas script. No programming study required — treat scripts as "reusable cleaning recipes" and collect them; two months later you'll have your own recipe library.</span></li>
       </ol>
 
-      <h2>常见问题 FAQ</h2>
-      <h3>Q：把公司表格贴给 AI，数据安全吗？</h3>
-      <p>这是必须严肃回答的问题。企业敏感数据（客户名单、财务明细、员工信息）<strong>不建议贴给任何在线 AI 服务</strong>，无论国内外产品——多数服务的用户协议都保留了用于训练的权利。折中方案：只贴表头和 5 行脱敏示例行，让 AI 写公式和脚本，真实数据永远留在你本地的 Excel 里运行。</p>
-      <h3>Q：WPS AI 和 Excel Copilot 值得付费吗？</h3>
-      <p>取决于你的表格频率。如果你每周处理表格超过 5 小时，套件内置 AI 的"选中区域直接问"体验确实比对话框来回粘贴顺畅，值得付费；如果只是偶尔用，通用对话模型的免费额度完全够。</p>
-      <h3>Q：我不会编程，代码路线是不是门槛太高？</h3>
-      <p>现在的答案是否定的。你需要做的只是把 AI 给你的脚本保存成 .py 文件，装一次 Python，之后每次双击运行。整个学习过程不超过半小时，而且 AI 自己会教你怎么装。把它理解成"使用一台新洗衣机"，而不是"学会造洗衣机"。</p>
-      <h3>Q：AI 生成的公式会不会算错？</h3>
-      <p>公式本身语法极少出错（这恰好是大模型的强项），出错通常源于你的需求描述有歧义。所以"逐段解释公式"这个要求很关键：解释的过程就是你自己复核逻辑的过程。涉及钱的公式，永远先用 10 行小数据验证一遍再全表应用。</p>
+      <h2><span class="zh">常见问题 FAQ</span><span class="en">FAQ</span></h2>
+      <h3><span class="zh">Q：把公司表格贴给 AI，数据安全吗？</span><span class="en">Q: Is it safe to paste company spreadsheets into AI?</span></h3>
+      <p><span class="zh">这是必须严肃回答的问题。企业敏感数据（客户名单、财务明细、员工信息）<strong>不建议贴给任何在线 AI 服务</strong>，无论国内外产品——多数服务的用户协议都保留了用于训练的权利。折中方案：只贴表头和 5 行脱敏示例行，让 AI 写公式和脚本，真实数据永远留在你本地的 Excel 里运行。</span><span class="en">This deserves a serious answer. Corporate sensitive data (customer lists, financial details, employee information) is <strong>not recommended for any online AI service</strong>, domestic or foreign — most services' terms reserve the right to use inputs for training. The compromise: paste only the headers and 5 anonymized sample rows, have AI write formulas and scripts, and keep the real data running in your local Excel, always.</span></p>
+      <h3><span class="zh">Q：WPS AI 和 Excel Copilot 值得付费吗？</span><span class="en">Q: Are WPS AI and Excel Copilot worth paying for?</span></h3>
+      <p><span class="zh">取决于你的表格频率。如果你每周处理表格超过 5 小时，套件内置 AI 的"选中区域直接问"体验确实比对话框来回粘贴顺畅，值得付费；如果只是偶尔用，通用对话模型的免费额度完全够。</span><span class="en">It depends on how often you work with spreadsheets. If you spend more than 5 hours a week on them, the built-in "select a range and ask" experience is genuinely smoother than shuttling between chat windows, and worth paying for; for occasional use, free quotas on general chat models are entirely sufficient.</span></p>
+      <h3><span class="zh">Q：我不会编程，代码路线是不是门槛太高？</span><span class="en">Q: I can't code — is the script route too high a barrier?</span></h3>
+      <p><span class="zh">现在的答案是否定的。你需要做的只是把 AI 给你的脚本保存成 .py 文件，装一次 Python，之后每次双击运行。整个学习过程不超过半小时，而且 AI 自己会教你怎么装。把它理解成"使用一台新洗衣机"，而不是"学会造洗衣机"。</span><span class="en">Not anymore. All you do is save the AI-provided script as a .py file, install Python once, and double-click to run it thereafter. The whole learning process takes under half an hour — and AI will teach you how to install it. Think of it as "using a new washing machine," not "learning to build one."</span></p>
+      <h3><span class="zh">Q：AI 生成的公式会不会算错？</span><span class="en">Q: Can AI-generated formulas compute incorrectly?</span></h3>
+      <p><span class="zh">公式本身语法极少出错（这恰好是大模型的强项），出错通常源于你的需求描述有歧义。所以"逐段解释公式"这个要求很关键：解释的过程就是你自己复核逻辑的过程。涉及钱的公式，永远先用 10 行小数据验证一遍再全表应用。</span><span class="en">The formula syntax itself rarely goes wrong (that's exactly a large model's strength); errors usually trace back to ambiguous descriptions of your needs. That's why the "explain the formula piece by piece" requirement is key — the explanation process is your own logic review. For money-related formulas, always validate on 10 rows of small data before applying to the full table.</span></p>
 
-      <h2>写在最后</h2>
-      <p>"AI 处理 Excel"不是一个问题，而是五个问题，各有各的答案。我的实测结论浓缩成一句话：<strong>让 AI 出脑力（公式、脚本、建议），让 Excel 出体力（存储、计算），别让 AI 干它不擅长的体力活（直接读整表）</strong>。下次再有人跟你说"AI 要取代 Excel"，你可以把这篇甩给他。</p>
+      <h2><span class="zh">写在最后</span><span class="en">Final Thoughts</span></h2>
+      <p><span class="zh">"AI 处理 Excel"不是一个问题，而是五个问题，各有各的答案。我的实测结论浓缩成一句话：<strong>让 AI 出脑力（公式、脚本、建议），让 Excel 出体力（存储、计算），别让 AI 干它不擅长的体力活（直接读整表）</strong>。下次再有人跟你说"AI 要取代 Excel"，你可以把这篇甩给他。</span><span class="en">"AI with Excel" isn't one question — it's five questions, each with its own answer. My tested conclusion in one sentence: <strong>let AI supply the brains (formulas, scripts, advice), let Excel supply the muscle (storage, computation), and never make AI do the grunt work it's bad at (reading entire tables directly)</strong>. Next time someone tells you "AI will replace Excel," send them this article.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
     </div>
   </main>
 
   <div class="author-box">
-<p><strong>主笔：<a href="author.html">阿泽</a></strong> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见<a href="author.html">作者介绍</a>。</p>
+<p><strong><span class="zh">主笔：</span><span class="en">Written by </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></strong><span class="zh"> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见</span><span class="en"> — 10 years in internet content, including two years full-time testing AI tools. Every review on this site follows the same process: use the tool myself for a full week, log real output, time spent and failures, verify specs against official docs, and only then write it up. We accept no paid ranking adjustments and never cover features we haven't gotten working ourselves. More about me and our testing methods on the </span><a href="author.html"><span class="zh">作者介绍</span><span class="en">author page</span></a><span class="zh">。</span><span class="en">.</span></p>
 </div>
 
 <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>AI效率派</h4>
-          <p>我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</p>
+          <h4>AI<span class="zh">效率派</span><span class="en"> Efficiency</span></h4>
+          <p><span class="zh">我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</span><span class="en">We believe AI doesn't replace people — it amplifies them. Every review on this site is written from real hands-on experience.</span></p>
         </div>
         <div>
-          <h4>内容分类</h4>
+          <h4><span class="zh">内容分类</span><span class="en">Categories</span></h4>
           <ul>
-            <li><a href="article-ai-writing.html">AI 写作</a></li>
-            <li><a href="article-ai-video.html">AI 视频</a></li>
-            <li><a href="article-ai-image.html">AI 绘画</a></li>
-            <li><a href="article-ai-office.html">AI 办公</a></li>
+            <li><a href="article-ai-writing.html"><span class="zh">AI 写作</span><span class="en">AI Writing</span></a></li>
+            <li><a href="article-ai-video.html"><span class="zh">AI 视频</span><span class="en">AI Video</span></a></li>
+            <li><a href="article-ai-image.html"><span class="zh">AI 绘画</span><span class="en">AI Art</span></a></li>
+            <li><a href="article-ai-office.html"><span class="zh">AI 办公</span><span class="en">AI Office</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>站点信息</h4>
+          <h4><span class="zh">站点信息</span><span class="en">Site Info</span></h4>
           <ul>
-            <li><a href="about.html">关于我们</a></li>
-            <li><a href="author.html">作者介绍</a></li>
-            <li><a href="contact.html">联系我们</a></li>
-            <li><a href="privacy.html">隐私政策</a></li>
-            <li><a href="sitemap.xml">站点地图</a></li>
+            <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a></li>
+            <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+            <li><a href="contact.html"><span class="zh">联系我们</span><span class="en">Contact</span></a></li>
+            <li><a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></a></li>
+            <li><a href="sitemap.xml"><span class="zh">站点地图</span><span class="en">Sitemap</span></a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 AI效率派 · 保留所有权利</div>
+      <div class="footer-bottom"><span class="zh">© 2026 AI效率派 · 保留所有权利</span><span class="en">© 2026 AI Efficiency Hub · All rights reserved</span></div>
     </div>
   </footer>
+<script src="lang.js"></script>
 </body>
 </html>

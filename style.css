@@ -149,3 +149,22 @@ img { max-width: 100%; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .nav-links { gap: 14px; font-size: 14px; }
 }
+
+/* ===== 中英文切换（配合 lang.js） ===== */
+/* 默认只显示中文；html[data-lang="en"] 时反转。无 JS 环境下英文隐藏、中文正常展示 */
+.en { display: none; }
+html[data-lang="en"] .en { display: inline; }
+html[data-lang="en"] .zh { display: none; }
+
+.lang-toggle {
+  margin-left: 18px; padding: 4px 12px;
+  border: 1.5px solid var(--primary); border-radius: 8px;
+  background: #fff; color: var(--primary);
+  font-size: 13px; font-weight: 600; font-family: inherit;
+  cursor: pointer; line-height: 1.5; vertical-align: middle;
+  transition: background .15s, color .15s;
+}
+.lang-toggle:hover { background: var(--primary); color: #fff; }
+@media (max-width: 760px) {
+  .lang-toggle { margin-left: 10px; padding: 3px 9px; font-size: 12px; }
+}

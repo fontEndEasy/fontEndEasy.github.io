@@ -5,8 +5,8 @@
      crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>用 AI 自学一门新技能：亲测有效的学习方法 - AI效率派</title>
-  <meta name="description" content="把 AI 当作私人导师，三个月从零学会一项新技能是否可行？我们记录了完整的 90 天实验过程、踩过的坑和最终效果。">
+  <title data-zh="用 AI 自学一门新技能：亲测有效的学习方法 - AI效率派" data-en="Teaching Yourself a New Skill with AI: Learning Methods That Actually Worked - AI Efficiency Hub">用 AI 自学一门新技能：亲测有效的学习方法 - AI效率派</title>
+  <meta name="description" content="把 AI 当作私人导师，三个月从零学会一项新技能是否可行？我们记录了完整的 90 天实验过程、踩过的坑和最终效果。" data-zh="把 AI 当作私人导师，三个月从零学会一项新技能是否可行？我们记录了完整的 90 天实验过程、踩过的坑和最终效果。" data-en="Can you learn a new skill from scratch in three months with AI as your private tutor? We documented the full 90-day experiment, the pitfalls and the final outcome.">
   <link rel="canonical" href="https://fontendeasy.github.io/article-ai-learning.html">
   <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -38,112 +38,114 @@
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="index.html">AI<span>效率派</span></a>
+      <a class="logo" href="index.html">AI<span><span class="zh">效率派</span><span class="en">Efficiency</span></span></a>
       <ul class="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="article-ai-writing.html">AI写作</a></li>
-        <li><a href="article-ai-video.html">AI视频</a></li>
-        <li><a href="article-ai-image.html">AI绘画</a></li>
-        <li><a href="author.html">作者介绍</a></li>
-        <li><a href="about.html">关于我们</a></li>
+        <li><a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a></li>
+        <li><a href="article-ai-writing.html"><span class="zh">AI写作</span><span class="en">AI Writing</span></a></li>
+        <li><a href="article-ai-video.html"><span class="zh">AI视频</span><span class="en">AI Video</span></a></li>
+        <li><a href="article-ai-image.html"><span class="zh">AI绘画</span><span class="en">AI Art</span></a></li>
+        <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+        <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About</span></a></li>
       </ul>
+      <button class="lang-toggle" type="button">EN</button>
     </div>
   </header>
 
   <main class="container">
     <div class="article-header">
-      <span class="card-tag">AI 学习</span>
-      <h1>用 AI 自学一门新技能：亲测有效的学习方法</h1>
-      <div class="article-meta">2026-08-10 · 约 8 分钟阅读 · 主笔：<a href="author.html">阿泽</a></div>
+      <span class="card-tag"><span class="zh">AI 学习</span><span class="en">AI Learning</span></span>
+      <h1><span class="zh">用 AI 自学一门新技能：亲测有效的学习方法</span><span class="en">Teaching Yourself a New Skill with AI: Learning Methods That Actually Worked</span></h1>
+      <div class="article-meta"><span class="zh">2026-08-10 · 约 8 分钟阅读 · 主笔：</span><span class="en">2026-08-10 · 8 min read · By </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></div>
     </div>
 
     <div class="article-body">
-      <p>我们做了一个 90 天实验：一位编辑从零开始，只依靠 AI 工具 + 免费公开资源自学编程基础，目标是独立完成一个可上线的小工具。这篇文章记录了完整过程——包括那些教材不会告诉你的坑。</p>
+      <p><span class="zh">我们做了一个 90 天实验：一位编辑从零开始，只依靠 AI 工具 + 免费公开资源自学编程基础，目标是独立完成一个可上线的小工具。这篇文章记录了完整过程——包括那些教材不会告诉你的坑。</span><span class="en">We ran a 90-day experiment: one editor started from zero, learning programming fundamentals using only AI tools + free public resources, with the goal of independently shipping a small usable tool. This article documents the whole journey — including the pitfalls no textbook will tell you about.</span></p>
 
-      <div class="tip">💡 太长不看版：① AI 最适合当"翻译官 + 陪练"，不适合当代写机器；② 最关键的一条规则——先自己想 20 分钟再问，并要求 AI"只提示不给答案"；③ 每天让 AI 出题巩固，输出比输入更能检验掌握程度；④ 尽早进入真实项目，哪怕很小。</div>
+      <div class="tip">💡 <span class="zh">太长不看版：① AI 最适合当"翻译官 + 陪练"，不适合当代写机器；② 最关键的一条规则——先自己想 20 分钟再问，并要求 AI"只提示不给答案"；③ 每天让 AI 出题巩固，输出比输入更能检验掌握程度；④ 尽早进入真实项目，哪怕很小。</span><span class="en">TL;DR: ① AI works best as a "translator + sparring partner," not a ghostwriter; ② the single most important rule — think for 20 minutes before asking, and require AI to "give hints only, never answers"; ③ have AI quiz you daily — output tests mastery better than input; ④ get into a real project as early as possible, however small.</span></div>
 
-      <h2>实验设定</h2>
+      <h2><span class="zh">实验设定</span><span class="en">Experiment Setup</span></h2>
       <ul>
-        <li><strong>基础：</strong>零编程经验，普通文科背景；</li>
-        <li><strong>每日投入：</strong>工作日 1 小时，周末 2 小时；</li>
-        <li><strong>学习方式：</strong>AI 对话工具担任主讲老师 + 答疑助教（实验中混合使用了 ChatGPT、Claude 和 DeepSeek——概念讲解用一个、批改作业用一个，交叉验证答案），公开文档做补充阅读；</li>
-        <li><strong>验收标准：</strong>90 天后独立完成一个"能被真实用户使用"的小网页工具。</li>
+        <li><span class="zh"><strong>基础：</strong>零编程经验，普通文科背景；</span><span class="en"><strong>Baseline:</strong> zero programming experience, ordinary humanities background;</span></li>
+        <li><span class="zh"><strong>每日投入：</strong>工作日 1 小时，周末 2 小时；</span><span class="en"><strong>Daily time:</strong> 1 hour on weekdays, 2 hours on weekends;</span></li>
+        <li><span class="zh"><strong>学习方式：</strong>AI 对话工具担任主讲老师 + 答疑助教（实验中混合使用了 ChatGPT、Claude 和 DeepSeek——概念讲解用一个、批改作业用一个，交叉验证答案），公开文档做补充阅读；</span><span class="en"><strong>Method:</strong> chat AI as lead lecturer + Q&A teaching assistant (we mixed ChatGPT, Claude and DeepSeek — one for concept explanations, one for grading homework, cross-verifying answers), with public documentation as supplementary reading;</span></li>
+        <li><span class="zh"><strong>验收标准：</strong>90 天后独立完成一个"能被真实用户使用"的小网页工具。</span><span class="en"><strong>Acceptance criterion:</strong> after 90 days, independently complete a small web tool "usable by real users."</span></li>
       </ul>
 
-      <h2>90 天的三个阶段</h2>
-      <h3>第 1–30 天：蜜月期，也是放弃高发期</h3>
-      <p>前两周的体验好到不真实——AI 有问必答、永不耐烦、能把任何概念翻译成大白话。但第 3 周出现了经典陷阱：<strong>"看懂了"和"会写了"是两回事</strong>。跟着 AI 的答案敲代码一切顺利，关掉对话窗口就写不出一行。</p>
-      <p>解决方案：强制执行"先自己写，卡住 20 分钟再问 AI"的规则，并且要求 AI"只给提示不给答案"。这一个改变让学习留存率显著提升。</p>
-      <h3>第 31–60 天：把 AI 从"老师"变成"陪练"</h3>
-      <p>这个阶段最有效的练习方式是让 AI 出题：每天让它根据已学内容出 3 道由易到难的练习题，做完让它批改并指出代码里的坏习惯。相当于拥有一个随叫随到的私教，成本为零。</p>
-      <h3>第 61–90 天：进入真实项目</h3>
-      <p>最后一个月开始做目标项目。真实项目和练习题的差距在于：没有标准答案、需求会变、总会冒出没学过的东西。AI 在这个阶段的价值从"教学"转向"救火"——报错信息的解读、陌生概念的速查、代码的重构建议。</p>
+      <h2><span class="zh">90 天的三个阶段</span><span class="en">The Three Stages of 90 Days</span></h2>
+      <h3><span class="zh">第 1–30 天：蜜月期，也是放弃高发期</span><span class="en">Days 1-30: The Honeymoon — and the Danger Zone for Quitting</span></h3>
+      <p><span class="zh">前两周的体验好到不真实——AI 有问必答、永不耐烦、能把任何概念翻译成大白话。但第 3 周出现了经典陷阱：<strong>"看懂了"和"会写了"是两回事</strong>。跟着 AI 的答案敲代码一切顺利，关掉对话窗口就写不出一行。</span><span class="en">The first two weeks felt unreal — AI answered every question, never lost patience, and translated any concept into plain language. But week 3 brought the classic trap: <strong>"understanding it" and "being able to write it" are two different things.</strong> Typing code alongside AI's answers went smoothly; close the chat window and not a single line would come out.</span></p>
+      <p><span class="zh">解决方案：强制执行"先自己写，卡住 20 分钟再问 AI"的规则，并且要求 AI"只给提示不给答案"。这一个改变让学习留存率显著提升。</span><span class="en">The fix: strictly enforce the rule "write it yourself first; only ask AI after being stuck 20 minutes," and require AI to "give hints, not answers." This single change markedly improved retention.</span></p>
+      <h3><span class="zh">第 31–60 天：把 AI 从"老师"变成"陪练"</span><span class="en">Days 31-60: Turning AI from "Teacher" into "Sparring Partner"</span></h3>
+      <p><span class="zh">这个阶段最有效的练习方式是让 AI 出题：每天让它根据已学内容出 3 道由易到难的练习题，做完让它批改并指出代码里的坏习惯。相当于拥有一个随叫随到的私教，成本为零。</span><span class="en">The most effective practice in this stage was having AI set exercises: every day, 3 problems from easy to hard based on what had been learned, then have it grade them and point out bad coding habits. The equivalent of an on-call private tutor, at zero cost.</span></p>
+      <h3><span class="zh">第 61–90 天：进入真实项目</span><span class="en">Days 61-90: Into the Real Project</span></h3>
+      <p><span class="zh">最后一个月开始做目标项目。真实项目和练习题的差距在于：没有标准答案、需求会变、总会冒出没学过的东西。AI 在这个阶段的价值从"教学"转向"救火"——报错信息的解读、陌生概念的速查、代码的重构建议。</span><span class="en">The final month was spent on the target project. The gap between real projects and exercises: no standard answers, shifting requirements, and unfamiliar things popping up constantly. AI's value shifted from "teaching" to "firefighting" — interpreting error messages, quick lookups of unfamiliar concepts, refactoring suggestions.</span></p>
 
-      <h2>三个阶段，一张表总结</h2>
+      <h2><span class="zh">三个阶段，一张表总结</span><span class="en">Three Stages, One Table</span></h2>
       <table>
-        <tr><th>阶段</th><th>AI 的角色</th><th>每天的关键动作</th><th>最大的坑</th></tr>
-        <tr><td>第 1–30 天</td><td>翻译官：概念通俗化</td><td>先自己写，卡 20 分钟再问</td><td>"看懂了"的幻觉</td></tr>
-        <tr><td>第 31–60 天</td><td>陪练：出题、批改、纠习惯</td><td>每天 3 道练习 + 记错题本</td><td>只练不总结</td></tr>
-        <tr><td>第 61–90 天</td><td>救火队员：排错、速查、重构</td><td>推进真实项目</td><td>AI 依赖症</td></tr>
+        <tr><th><span class="zh">阶段</span><span class="en">Stage</span></th><th><span class="zh">AI 的角色</span><span class="en">AI's Role</span></th><th><span class="zh">每天的关键动作</span><span class="en">Daily Key Action</span></th><th><span class="zh">最大的坑</span><span class="en">Biggest Pitfall</span></th></tr>
+        <tr><td><span class="zh">第 1–30 天</span><span class="en">Days 1-30</span></td><td><span class="zh">翻译官：概念通俗化</span><span class="en">Translator: concepts made plain</span></td><td><span class="zh">先自己写，卡 20 分钟再问</span><span class="en">Write first; ask after 20 min stuck</span></td><td><span class="zh">"看懂了"的幻觉</span><span class="en">The "I understood it" illusion</span></td></tr>
+        <tr><td><span class="zh">第 31–60 天</span><span class="en">Days 31-60</span></td><td><span class="zh">陪练：出题、批改、纠习惯</span><span class="en">Sparring partner: quizzes, grading, habit fixes</span></td><td><span class="zh">每天 3 道练习 + 记错题本</span><span class="en">3 daily exercises + error notebook</span></td><td><span class="zh">只练不总结</span><span class="en">Practicing without summarizing</span></td></tr>
+        <tr><td><span class="zh">第 61–90 天</span><span class="en">Days 61-90</span></td><td><span class="zh">救火队员：排错、速查、重构</span><span class="en">Firefighter: debugging, lookups, refactoring</span></td><td><span class="zh">推进真实项目</span><span class="en">Push the real project forward</span></td><td><span class="zh">AI 依赖症</span><span class="en">AI dependence</span></td></tr>
       </table>
-      <p>这个"角色三变"是整个实验最有价值的发现：<strong>AI 的用法应该随学习阶段主动调整</strong>，一成不变地"有问必答"反而是效率最低的用法。</p>
+      <p><span class="zh">这个"角色三变"是整个实验最有价值的发现：<strong>AI 的用法应该随学习阶段主动调整</strong>，一成不变地"有问必答"反而是效率最低的用法。</span><span class="en">This "triple role shift" was the experiment's most valuable finding: <strong>how you use AI should change actively with your learning stage</strong> — an unchanging "answers everything" mode is actually the least efficient approach.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
 
-      <h2>最终结果</h2>
-      <p>第 88 天，项目上线。功能不复杂，但确实可用。更重要的是，实验者已经具备了"遇到新问题知道去哪找答案"的元能力——这比记住多少语法都值钱。</p>
+      <h2><span class="zh">最终结果</span><span class="en">Final Outcome</span></h2>
+      <p><span class="zh">第 88 天，项目上线。功能不复杂，但确实可用。更重要的是，实验者已经具备了"遇到新问题知道去哪找答案"的元能力——这比记住多少语法都值钱。</span><span class="en">On day 88, the project went live. The features weren't complex, but it genuinely worked. More importantly, the experimenter had acquired the meta-skill of "knowing where to look when facing a new problem" — worth more than any amount of memorized syntax.</span></p>
 
-      <h2>给自学者的五条建议</h2>
+      <h2><span class="zh">给自学者的五条建议</span><span class="en">Five Tips for Self-Learners</span></h2>
       <ol>
-        <li><strong>先自己想 20 分钟再问。</strong>挣扎的过程就是学习本身，别让 AI 剥夺它；</li>
-        <li><strong>要求 AI"只提示不代劳"。</strong>在提示词里明确写"不要直接给答案，用提问引导我"；</li>
-        <li><strong>每天让 AI 出题巩固。</strong>输出比输入更能检验掌握程度；</li>
-        <li><strong>建立错题本。</strong>把每次卡壳的原因记下来，AI 能帮你归纳同类错误；</li>
-        <li><strong>尽早进入真实项目。</strong>哪怕很小，真实需求带来的学习强度远超任何课程。</li>
+        <li><span class="zh"><strong>先自己想 20 分钟再问。</strong>挣扎的过程就是学习本身，别让 AI 剥夺它；</span><span class="en"><strong>Think for 20 minutes before asking.</strong> The struggle IS the learning — don't let AI take it away;</span></li>
+        <li><span class="zh"><strong>要求 AI"只提示不代劳"。</strong>在提示词里明确写"不要直接给答案，用提问引导我"；</span><span class="en"><strong>Require AI to "hint, not do it for you."</strong> Write it explicitly in the prompt: "don't give the answer directly — guide me with questions";</span></li>
+        <li><span class="zh"><strong>每天让 AI 出题巩固。</strong>输出比输入更能检验掌握程度；</span><span class="en"><strong>Have AI quiz you daily.</strong> Output tests mastery better than input;</span></li>
+        <li><span class="zh"><strong>建立错题本。</strong>把每次卡壳的原因记下来，AI 能帮你归纳同类错误；</span><span class="en"><strong>Keep an error notebook.</strong> Record why you got stuck each time — AI can help you group similar mistakes;</span></li>
+        <li><span class="zh"><strong>尽早进入真实项目。</strong>哪怕很小，真实需求带来的学习强度远超任何课程。</span><span class="en"><strong>Enter a real project early.</strong> However small, real requirements produce learning intensity no course can match.</span></li>
       </ol>
 
-      <div class="tip">💡 警惕"AI 依赖症"：如果你发现自己离开 AI 连第一步都不知道怎么迈，说明前期的理解欠账了。回退一个阶段，把基础补扎实。</div>
+      <div class="tip">💡 <span class="zh">警惕"AI 依赖症"：如果你发现自己离开 AI 连第一步都不知道怎么迈，说明前期的理解欠账了。回退一个阶段，把基础补扎实。</span><span class="en">Watch out for "AI dependence": if you find yourself unable to take the first step without AI, your earlier understanding is in arrears. Fall back one stage and shore up the fundamentals.</span></div>
 
-      <h2>结语</h2>
-      <p>AI 没有让"学会一件事"变快，它让"放弃一件事"变难了——因为最容易劝退自学者的"无人可问"消失了。三个月够不够学会一门技能？实验证明：够，前提是你每天都真的坐在桌前。</p>
+      <h2><span class="zh">结语</span><span class="en">Closing</span></h2>
+      <p><span class="zh">AI 没有让"学会一件事"变快，它让"放弃一件事"变难了——因为最容易劝退自学者的"无人可问"消失了。三个月够不够学会一门技能？实验证明：够，前提是你每天都真的坐在桌前。</span><span class="en">AI hasn't made "learning something" faster — it has made "giving up on something" harder, because the thing that most often drives self-learners away, "having no one to ask," has disappeared. Is three months enough to learn a skill? The experiment says yes — provided you actually sit down at the desk every single day.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
     </div>
   </main>
 
   <div class="author-box">
-<p><strong>主笔：<a href="author.html">阿泽</a></strong> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见<a href="author.html">作者介绍</a>。</p>
+<p><strong><span class="zh">主笔：</span><span class="en">Written by </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></strong><span class="zh"> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见</span><span class="en"> — 10 years in internet content, including two years full-time testing AI tools. Every review on this site follows the same process: use the tool myself for a full week, log real output, time spent and failures, verify specs against official docs, and only then write it up. We accept no paid ranking adjustments and never cover features we haven't gotten working ourselves. More about me and our testing methods on the </span><a href="author.html"><span class="zh">作者介绍</span><span class="en">author page</span></a><span class="zh">。</span><span class="en">.</span></p>
 </div>
 
 <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>AI效率派</h4>
-          <p>我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</p>
+          <h4>AI<span class="zh">效率派</span><span class="en"> Efficiency</span></h4>
+          <p><span class="zh">我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</span><span class="en">We believe AI doesn't replace people — it amplifies them. Every review on this site is written from real hands-on experience.</span></p>
         </div>
         <div>
-          <h4>内容分类</h4>
+          <h4><span class="zh">内容分类</span><span class="en">Categories</span></h4>
           <ul>
-            <li><a href="article-ai-writing.html">AI 写作</a></li>
-            <li><a href="article-ai-video.html">AI 视频</a></li>
-            <li><a href="article-ai-image.html">AI 绘画</a></li>
-            <li><a href="article-ai-office.html">AI 办公</a></li>
+            <li><a href="article-ai-writing.html"><span class="zh">AI 写作</span><span class="en">AI Writing</span></a></li>
+            <li><a href="article-ai-video.html"><span class="zh">AI 视频</span><span class="en">AI Video</span></a></li>
+            <li><a href="article-ai-image.html"><span class="zh">AI 绘画</span><span class="en">AI Art</span></a></li>
+            <li><a href="article-ai-office.html"><span class="zh">AI 办公</span><span class="en">AI Office</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>站点信息</h4>
+          <h4><span class="zh">站点信息</span><span class="en">Site Info</span></h4>
           <ul>
-            <li><a href="about.html">关于我们</a></li>
-            <li><a href="author.html">作者介绍</a></li>
-            <li><a href="contact.html">联系我们</a></li>
-            <li><a href="privacy.html">隐私政策</a></li>
-            <li><a href="sitemap.xml">站点地图</a></li>
+            <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a></li>
+            <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+            <li><a href="contact.html"><span class="zh">联系我们</span><span class="en">Contact</span></a></li>
+            <li><a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></a></li>
+            <li><a href="sitemap.xml"><span class="zh">站点地图</span><span class="en">Sitemap</span></a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 AI效率派 · 保留所有权利</div>
+      <div class="footer-bottom"><span class="zh">© 2026 AI效率派 · 保留所有权利</span><span class="en">© 2026 AI Efficiency Hub · All rights reserved</span></div>
     </div>
   </footer>
+<script src="lang.js"></script>
 </body>
 </html>

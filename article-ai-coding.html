@@ -5,8 +5,8 @@
      crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI 编程助手横评：从代码补全到独立写码该怎么选？ - AI效率派</title>
-  <meta name="description" content="我们用三个真实项目实测主流 AI 编程助手，从代码补全、跨文件理解、Bug 排查到项目级生成全面对比，程序员和非程序员都能看懂的选择指南。">
+  <title data-zh="AI 编程助手横评：从代码补全到独立写码该怎么选？ - AI效率派" data-en="AI Coding Assistants Compared: From Autocomplete to Autonomous Agents — How to Choose - AI Efficiency Hub">AI 编程助手横评：从代码补全到独立写码该怎么选？ - AI效率派</title>
+  <meta name="description" content="我们用三个真实项目实测主流 AI 编程助手，从代码补全、跨文件理解、Bug 排查到项目级生成全面对比，程序员和非程序员都能看懂的选择指南。" data-zh="我们用三个真实项目实测主流 AI 编程助手，从代码补全、跨文件理解、Bug 排查到项目级生成全面对比，程序员和非程序员都能看懂的选择指南。" data-en="We tested mainstream AI coding assistants on three real projects — autocomplete, cross-file understanding, bug hunting and project-level generation — a selection guide both programmers and non-programmers can follow.">
   <link rel="canonical" href="https://fontendeasy.github.io/article-ai-coding.html">
   <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -38,117 +38,119 @@
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="index.html">AI<span>效率派</span></a>
+      <a class="logo" href="index.html">AI<span><span class="zh">效率派</span><span class="en">Efficiency</span></span></a>
       <ul class="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="article-ai-writing.html">AI写作</a></li>
-        <li><a href="article-ai-video.html">AI视频</a></li>
-        <li><a href="article-ai-image.html">AI绘画</a></li>
-        <li><a href="author.html">作者介绍</a></li>
-        <li><a href="about.html">关于我们</a></li>
+        <li><a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a></li>
+        <li><a href="article-ai-writing.html"><span class="zh">AI写作</span><span class="en">AI Writing</span></a></li>
+        <li><a href="article-ai-video.html"><span class="zh">AI视频</span><span class="en">AI Video</span></a></li>
+        <li><a href="article-ai-image.html"><span class="zh">AI绘画</span><span class="en">AI Art</span></a></li>
+        <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+        <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About</span></a></li>
       </ul>
+      <button class="lang-toggle" type="button">EN</button>
     </div>
   </header>
 
   <main class="container">
     <div class="article-header">
-      <span class="card-tag">AI 编程</span>
-      <h1>AI 编程助手横评：从代码补全到独立写码该怎么选？</h1>
-      <div class="article-meta">2026-08-29 · 约 10 分钟阅读 · 主笔：<a href="author.html">阿泽</a></div>
+      <span class="card-tag"><span class="zh">AI 编程</span><span class="en">AI Coding</span></span>
+      <h1><span class="zh">AI 编程助手横评：从代码补全到独立写码该怎么选？</span><span class="en">AI Coding Assistants Compared: From Autocomplete to Autonomous Agents — How to Choose</span></h1>
+      <div class="article-meta"><span class="zh">2026-08-29 · 约 10 分钟阅读 · 主笔：</span><span class="en">2026-08-29 · 10 min read · By </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></div>
     </div>
 
     <div class="article-body">
-      <p>AI 编程工具在 2026 年分化成了两个物种：一种是"骑在你副驾上的补全工具"，另一种是"能独立承包整个任务的智能体"。我们让两类工具各显神通，跑完三个真实项目——一个小程序后端、一个数据可视化页面、一个老项目重构，用代码量和返工率说话。</p>
+      <p><span class="zh">AI 编程工具在 2026 年分化成了两个物种：一种是"骑在你副驾上的补全工具"，另一种是"能独立承包整个任务的智能体"。我们让两类工具各显神通，跑完三个真实项目——一个小程序后端、一个数据可视化页面、一个老项目重构，用代码量和返工率说话。</span><span class="en">In 2026, AI coding tools have split into two species: "completion tools riding shotgun beside you" and "agents that can take on an entire task independently." We let both species show their stuff across three real projects — a mini-program backend, a data-visualization page, and a legacy-project refactor — and let lines of code and rework rates do the talking.</span></p>
 
-      <div class="tip">💡 太长不看版：① 补全型和智能体型不是竞争关系，而是上下游分工——智能体搭骨架，补全填细节；② 智能体"无需人工修改即可上线"的代码只有六成左右，验收成本别低估；③ 补全工具的价值需要两周学习期，给它耐心；④ 零基础用户的核心能力变成了"把需求说清楚 + 验证结果"。</div>
+      <div class="tip">💡 <span class="zh">太长不看版：① 补全型和智能体型不是竞争关系，而是上下游分工——智能体搭骨架，补全填细节；② 智能体"无需人工修改即可上线"的代码只有六成左右，验收成本别低估；③ 补全工具的价值需要两周学习期，给它耐心；④ 零基础用户的核心能力变成了"把需求说清楚 + 验证结果"。</span><span class="en">TL;DR: ① Completion tools and agents aren't competitors — they're upstream/downstream partners: agents build the skeleton, completion fills in details; ② only about 60% of agent code is "ship-ready without human edits" — don't underestimate the acceptance cost; ③ completion tools need a two-week learning period to show their value — be patient; ④ for zero-background users, the core skills become "state your requirements clearly + verify the results."</span></div>
 
-      <h2>三个测试项目</h2>
+      <h2><span class="zh">三个测试项目</span><span class="en">The Three Test Projects</span></h2>
       <ul>
-        <li><strong>项目 A（从零开发）：</strong>一个带用户系统的中小型 Web 应用，考察项目级生成能力；</li>
-        <li><strong>项目 B（功能迭代）：</strong>在陌生开源项目上加新功能，考察跨文件理解；</li>
-        <li><strong>项目 C（老代码重构）：</strong>千行级祖传代码升级，考察 Bug 定位与安全修改。</li>
+        <li><span class="zh"><strong>项目 A（从零开发）：</strong>一个带用户系统的中小型 Web 应用，考察项目级生成能力；</span><span class="en"><strong>Project A (from scratch):</strong> a small-to-mid web app with a user system, testing project-level generation;</span></li>
+        <li><span class="zh"><strong>项目 B（功能迭代）：</strong>在陌生开源项目上加新功能，考察跨文件理解；</span><span class="en"><strong>Project B (feature iteration):</strong> adding a new feature to an unfamiliar open-source project, testing cross-file understanding;</span></li>
+        <li><span class="zh"><strong>项目 C（老代码重构）：</strong>千行级祖传代码升级，考察 Bug 定位与安全修改。</span><span class="en"><strong>Project C (legacy refactor):</strong> upgrading thousand-line legacy code, testing bug location and safe modification.</span></li>
       </ul>
 
-      <h2>核心结论</h2>
-      <p>补全型工具和智能体型工具不是竞争关系，而是上下级关系：智能体负责"搭骨架、跑通闭环"，补全负责"填细节、保持心流"。只买一个的话，专业开发者选补全型+对话组合的收益最稳定；非专业开发者想让 AI 直接交付完整应用，智能体型是目前唯一可行的路。</p>
+      <h2><span class="zh">核心结论</span><span class="en">Core Conclusion</span></h2>
+      <p><span class="zh">补全型工具和智能体型工具不是竞争关系，而是上下级关系：智能体负责"搭骨架、跑通闭环"，补全负责"填细节、保持心流"。只买一个的话，专业开发者选补全型+对话组合的收益最稳定；非专业开发者想让 AI 直接交付完整应用，智能体型是目前唯一可行的路。</span><span class="en">Completion tools and agent tools aren't competitors — they form a hierarchy: the agent "builds the skeleton and closes the loop," while completion "fills in details and keeps your flow state." If you buy only one: professional developers get the most stable returns from completion + chat; non-professionals who want AI to deliver a complete app directly will find agents the only viable path today.</span></p>
 
-      <h2>能力对比表</h2>
+      <h2><span class="zh">能力对比表</span><span class="en">Capability Comparison</span></h2>
       <table>
-        <tr><th>场景</th><th>补全型工具</th><th>智能体型工具</th><th>胜出方</th></tr>
-        <tr><td>日常写码提效</td><td>极其顺手</td><td>大材小用</td><td>补全型</td></tr>
-        <tr><td>从零做完整项目</td><td>需要人主导</td><td>可自主闭环</td><td>智能体型</td></tr>
-        <tr><td>陌生代码库上手</td><td>一般</td><td>自动索引理解快</td><td>智能体型</td></tr>
-        <tr><td>精细重构与调优</td><td>可控性强</td><td>改动面过大</td><td>补全型</td></tr>
+        <tr><th><span class="zh">场景</span><span class="en">Scenario</span></th><th><span class="zh">补全型工具</span><span class="en">Completion Tools</span></th><th><span class="zh">智能体型工具</span><span class="en">Agent Tools</span></th><th><span class="zh">胜出方</span><span class="en">Winner</span></th></tr>
+        <tr><td><span class="zh">日常写码提效</span><span class="en">Daily coding speedup</span></td><td><span class="zh">极其顺手</span><span class="en">Extremely smooth</span></td><td><span class="zh">大材小用</span><span class="en">Overkill</span></td><td><span class="zh">补全型</span><span class="en">Completion</span></td></tr>
+        <tr><td><span class="zh">从零做完整项目</span><span class="en">Full project from scratch</span></td><td><span class="zh">需要人主导</span><span class="en">Needs human lead</span></td><td><span class="zh">可自主闭环</span><span class="en">Can close the loop itself</span></td><td><span class="zh">智能体型</span><span class="en">Agent</span></td></tr>
+        <tr><td><span class="zh">陌生代码库上手</span><span class="en">Onboarding to an unfamiliar codebase</span></td><td><span class="zh">一般</span><span class="en">Mediocre</span></td><td><span class="zh">自动索引理解快</span><span class="en">Fast with auto-indexing</span></td><td><span class="zh">智能体型</span><span class="en">Agent</span></td></tr>
+        <tr><td><span class="zh">精细重构与调优</span><span class="en">Fine-grained refactor & tuning</span></td><td><span class="zh">可控性强</span><span class="en">Highly controllable</span></td><td><span class="zh">改动面过大</span><span class="en">Blast radius too large</span></td><td><span class="zh">补全型</span><span class="en">Completion</span></td></tr>
       </table>
 
-      <p>这次实测的代表性产品，按两个物种归类：<strong>补全型</strong>——GitHub Copilot（老牌标杆）、通义灵码 / 文心快码（国内免费档主力）；<strong>AI 原生编辑器</strong>——Cursor、Windsurf（补全与对话一体，介于两个物种之间）；<strong>智能体型</strong>——Claude Code、OpenAI Codex 类（给需求、还代码，全程自主）。排名不分先后，选型建议见下文按人群部分。</p>
+      <p><span class="zh">这次实测的代表性产品，按两个物种归类：<strong>补全型</strong>——GitHub Copilot（老牌标杆）、通义灵码 / 文心快码（国内免费档主力）；<strong>AI 原生编辑器</strong>——Cursor、Windsurf（补全与对话一体，介于两个物种之间）；<strong>智能体型</strong>——Claude Code、OpenAI Codex 类（给需求、还代码，全程自主）。排名不分先后，选型建议见下文按人群部分。</span><span class="en">Representative products in this test, grouped by species: <strong>Completion</strong> — GitHub Copilot (the veteran benchmark), Tongyi Lingma / Wenxin Kuaima (mainstays of the free tiers in China); <strong>AI-native editors</strong> — Cursor, Windsurf (completion and chat in one, sitting between the two species); <strong>Agents</strong> — Claude Code, OpenAI Codex-class tools (you give requirements, they return code, fully autonomous). In no particular order; selection advice by user group below.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
 
-      <h2>实测中的三个真相</h2>
-      <h3>1. 智能体的"一次成功率"被高估了</h3>
-      <p>项目 A 中，智能体首次生成的代码确实能跑，但把安全校验、边界情况算进去，"无需人工修改即可上线"的比例大约只有六成。剩下的四成修改成本，不比自己写低多少。</p>
-      <h3>2. 补全工具最值钱的是"懂你的项目"</h3>
-      <p>同一款补全工具，刚装上和用了两周之后是两个产品——它需要时间学习你的代码风格、命名习惯和项目结构。给工具一点耐心，第二周开始提效曲线才真正起来。</p>
-      <h3>3. 不会编程的人也能交付应用，但要学会验收</h3>
-      <p>项目 A 我们还让一位不会写代码的编辑独立完成了一版，能跑通核心流程。但她坦言："AI 说我做完了，我不知道它是不是真的做完了。"零基础用户的核心能力不再是写码，而是把需求说清楚和验证结果。</p>
+      <h2><span class="zh">实测中的三个真相</span><span class="en">Three Truths from Testing</span></h2>
+      <h3><span class="zh">1. 智能体的"一次成功率"被高估了</span><span class="en">1. Agents' First-Pass Success Rate Is Overrated</span></h3>
+      <p><span class="zh">项目 A 中，智能体首次生成的代码确实能跑，但把安全校验、边界情况算进去，"无需人工修改即可上线"的比例大约只有六成。剩下的四成修改成本，不比自己写低多少。</span><span class="en">In Project A, the agent's first-generation code did run — but counting security checks and edge cases, the share that was "ship-ready without human edits" was only about 60%. The remaining 40% in fix-up costs wasn't much cheaper than writing it yourself.</span></p>
+      <h3><span class="zh">2. 补全工具最值钱的是"懂你的项目"</span><span class="en">2. A Completion Tool's Greatest Value Is Knowing Your Project</span></h3>
+      <p><span class="zh">同一款补全工具，刚装上和用了两周之后是两个产品——它需要时间学习你的代码风格、命名习惯和项目结构。给工具一点耐心，第二周开始提效曲线才真正起来。</span><span class="en">The same completion tool is two different products freshly installed versus two weeks in — it needs time to learn your code style, naming habits and project structure. Give it some patience; the efficiency curve truly takes off from week two.</span></p>
+      <h3><span class="zh">3. 不会编程的人也能交付应用，但要学会验收</span><span class="en">3. Non-Programmers Can Ship Apps Too — If They Learn Acceptance Testing</span></h3>
+      <p><span class="zh">项目 A 我们还让一位不会写代码的编辑独立完成了一版，能跑通核心流程。但她坦言："AI 说我做完了，我不知道它是不是真的做完了。"零基础用户的核心能力不再是写码，而是把需求说清楚和验证结果。</span><span class="en">In Project A, we also had a non-coding editor complete a version independently, and the core flows ran. But as she put it: "The AI said it was done — I had no way of knowing whether it really was." For zero-background users, the core skill is no longer writing code; it's stating requirements clearly and verifying results.</span></p>
 
-      <div class="tip">💡 提效组合拳：智能体先搭出可运行的最小闭环 → 人工审查架构 → 补全工具填充业务细节 → 对话模型写测试用例。四步走下来，返工率显著低于任何单一工具全包。</div>
+      <div class="tip">💡 <span class="zh">提效组合拳：智能体先搭出可运行的最小闭环 → 人工审查架构 → 补全工具填充业务细节 → 对话模型写测试用例。四步走下来，返工率显著低于任何单一工具全包。</span><span class="en">The combo play: agent builds a runnable minimal loop first → human reviews the architecture → completion tool fills in business details → chat model writes test cases. Four steps in, the rework rate is significantly lower than letting any single tool do everything.</span></div>
 
-      <h2>按人群给建议</h2>
+      <h2><span class="zh">按人群给建议</span><span class="en">Advice by User Group</span></h2>
       <ul>
-        <li><strong>职业开发者：</strong>主力补全型 + 订阅一个智能体处理脏活累活；</li>
-        <li><strong>半路出家 / 全栈个体户：</strong>智能体型优先，快速交付大于代码洁癖；</li>
-        <li><strong>完全不会编程的人：</strong>从智能体 + 模板项目起步，先跑通再谈优化；</li>
-        <li><strong>团队协作场景：</strong>注意代码隐私条款，敏感项目优先选支持私有化部署的方案。</li>
+        <li><span class="zh"><strong>职业开发者：</strong>主力补全型 + 订阅一个智能体处理脏活累活；</span><span class="en"><strong>Professional developers:</strong> a completion tool as your workhorse + one agent subscription for the dirty work;</span></li>
+        <li><span class="zh"><strong>半路出家 / 全栈个体户：</strong>智能体型优先，快速交付大于代码洁癖；</span><span class="en"><strong>Career-changers / solo full-stackers:</strong> agents first — fast delivery beats code purity;</span></li>
+        <li><span class="zh"><strong>完全不会编程的人：</strong>从智能体 + 模板项目起步，先跑通再谈优化；</span><span class="en"><strong>Complete non-programmers:</strong> start with an agent + a template project — get it running first, optimize later;</span></li>
+        <li><span class="zh"><strong>团队协作场景：</strong>注意代码隐私条款，敏感项目优先选支持私有化部署的方案。</span><span class="en"><strong>Team settings:</strong> mind the code-privacy terms — for sensitive projects, prefer options with private deployment.</span></li>
       </ul>
 
-      <h2>常见问题</h2>
-      <h3>AI 写的代码有版权风险吗？</h3>
-      <p>主流厂商均提供版权赔偿条款（企业版），个人开发者风险较低。但把 AI 生成的代码直接混入商业项目时，建议了解所用工具的服务条款，敏感项目优先选择可私有化部署的方案。</p>
-      <h3>初学者直接用 AI 写代码，会不会学不会编程？</h3>
-      <p>会削弱基础，除非你主动"先写再问"。参考我们另一篇<a href="article-ai-learning.html">《用 AI 自学一门新技能》</a>里的方法：要求 AI 只提示不代劳，学习效果反而更好。</p>
+      <h2><span class="zh">常见问题</span><span class="en">FAQ</span></h2>
+      <h3><span class="zh">AI 写的代码有版权风险吗？</span><span class="en">Is there copyright risk in AI-written code?</span></h3>
+      <p><span class="zh">主流厂商均提供版权赔偿条款（企业版），个人开发者风险较低。但把 AI 生成的代码直接混入商业项目时，建议了解所用工具的服务条款，敏感项目优先选择可私有化部署的方案。</span><span class="en">Mainstream vendors offer copyright indemnification clauses (enterprise editions), and individual developers face lower risk. But when mixing AI-generated code directly into commercial projects, understand your tool's terms of service — and for sensitive projects, prefer privately deployable options.</span></p>
+      <h3><span class="zh">初学者直接用 AI 写代码，会不会学不会编程？</span><span class="en">If beginners let AI write code for them, will they never learn programming?</span></h3>
+      <p><span class="zh">会削弱基础，除非你主动"先写再问"。参考我们另一篇<a href="article-ai-learning.html">《用 AI 自学一门新技能》</a>里的方法：要求 AI 只提示不代劳，学习效果反而更好。</span><span class="en">Yes, it weakens fundamentals — unless you deliberately "write first, ask after." See the method in our related article <a href="article-ai-learning.html">Teaching Yourself a New Skill with AI</a>: require AI to give hints without doing it for you, and learning outcomes actually improve.</span></p>
 
-      <h2>写在最后</h2>
-      <p>AI 编程工具不会淘汰程序员，但会加速淘汰"只会按部就班写代码"的工作方式。真正的变化是：写代码越来越便宜，判断代码好不好、该不该这么写的判断力越来越值钱。</p>
+      <h2><span class="zh">写在最后</span><span class="en">Final Thoughts</span></h2>
+      <p><span class="zh">AI 编程工具不会淘汰程序员，但会加速淘汰"只会按部就班写代码"的工作方式。真正的变化是：写代码越来越便宜，判断代码好不好、该不该这么写的判断力越来越值钱。</span><span class="en">AI coding tools won't eliminate programmers — but they will accelerate the extinction of the work style of "only writing code by rote." The real change: writing code keeps getting cheaper, while the judgment to tell whether code is good — and whether it should be written this way at all — keeps getting more valuable.</span></p>
 
-      <div class="ad-slot">广告位（Google AdSense 审核通过后自动展示）</div>
+      <div class="ad-slot"><span class="zh">广告位（Google AdSense 审核通过后自动展示）</span><span class="en">Ad slot (auto-displayed once Google AdSense approval takes effect)</span></div>
     </div>
   </main>
 
   <div class="author-box">
-<p><strong>主笔：<a href="author.html">阿泽</a></strong> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见<a href="author.html">作者介绍</a>。</p>
+<p><strong><span class="zh">主笔：</span><span class="en">Written by </span><a href="author.html"><span class="zh">阿泽</span><span class="en">A Ze</span></a></strong><span class="zh"> —— 十年互联网内容从业，其中两年全职做 AI 工具实测。本站每篇评测都走同一套流程：先自己用满一周，记录真实产出、耗时和翻车点，再对照官方文档核对参数，最后才写成文。不接受任何形式的付费排名调整，也不写自己没跑通过的功能。更多关于我和测试方法，见</span><span class="en"> — 10 years in internet content, including two years full-time testing AI tools. Every review on this site follows the same process: use the tool myself for a full week, log real output, time spent and failures, verify specs against official docs, and only then write it up. We accept no paid ranking adjustments and never cover features we haven't gotten working ourselves. More about me and our testing methods on the </span><a href="author.html"><span class="zh">作者介绍</span><span class="en">author page</span></a><span class="zh">。</span><span class="en">.</span></p>
 </div>
 
 <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>AI效率派</h4>
-          <p>我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</p>
+          <h4>AI<span class="zh">效率派</span><span class="en"> Efficiency</span></h4>
+          <p><span class="zh">我们相信 AI 不是取代人，而是放大人的能力。本站所有评测均基于真实使用体验撰写。</span><span class="en">We believe AI doesn't replace people — it amplifies them. Every review on this site is written from real hands-on experience.</span></p>
         </div>
         <div>
-          <h4>内容分类</h4>
+          <h4><span class="zh">内容分类</span><span class="en">Categories</span></h4>
           <ul>
-            <li><a href="article-ai-writing.html">AI 写作</a></li>
-            <li><a href="article-ai-video.html">AI 视频</a></li>
-            <li><a href="article-ai-image.html">AI 绘画</a></li>
-            <li><a href="article-ai-office.html">AI 办公</a></li>
+            <li><a href="article-ai-writing.html"><span class="zh">AI 写作</span><span class="en">AI Writing</span></a></li>
+            <li><a href="article-ai-video.html"><span class="zh">AI 视频</span><span class="en">AI Video</span></a></li>
+            <li><a href="article-ai-image.html"><span class="zh">AI 绘画</span><span class="en">AI Art</span></a></li>
+            <li><a href="article-ai-office.html"><span class="zh">AI 办公</span><span class="en">AI Office</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>站点信息</h4>
+          <h4><span class="zh">站点信息</span><span class="en">Site Info</span></h4>
           <ul>
-            <li><a href="about.html">关于我们</a></li>
-            <li><a href="author.html">作者介绍</a></li>
-            <li><a href="contact.html">联系我们</a></li>
-            <li><a href="privacy.html">隐私政策</a></li>
-            <li><a href="sitemap.xml">站点地图</a></li>
+            <li><a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a></li>
+            <li><a href="author.html"><span class="zh">作者介绍</span><span class="en">Author</span></a></li>
+            <li><a href="contact.html"><span class="zh">联系我们</span><span class="en">Contact</span></a></li>
+            <li><a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></a></li>
+            <li><a href="sitemap.xml"><span class="zh">站点地图</span><span class="en">Sitemap</span></a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 AI效率派 · 保留所有权利</div>
+      <div class="footer-bottom"><span class="zh">© 2026 AI效率派 · 保留所有权利</span><span class="en">© 2026 AI Efficiency Hub · All rights reserved</span></div>
     </div>
   </footer>
+<script src="lang.js"></script>
 </body>
 </html>
